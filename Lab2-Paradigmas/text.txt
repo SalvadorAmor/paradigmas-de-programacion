@@ -1,0 +1,1358 @@
+javac -d bin -cp src:lib/json-20230618.jar src/FeedReaderMain.java
+************* FeedReader version 1.0 *************
+--------------------------------------------------------------------------
+Título: G7 Finance Ministers Show Unity in Support of Ukraine Against Russia
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Finance              Other           -               1         
+in                   Other           -               1         
+Support              Other           -               1         
+of                   Other           -               2         
+Ukraine              Other           -               1         
+officials            Other           -               1         
+avoided              Other           -               1         
+condemnation         Other           -               1         
+tariffs              Other           -               1         
+but                  Other           -               1         
+committed            Other           -               1         
+trying               Other           -               1         
+reduce               Other           -               1         
+policy               Other           -               1         
+uncertainty          Other           -               1         
+--------------------------------------------------------------------------
+Título: Without a Prenup, David Geffen’s Divorce Could Get Interesting
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Without              Other           -               1         
+a                    Other           -               1         
+David                Other           -               2         
+Divorce              Other           -               1         
+Could                Other           -               1         
+Get                  Other           -               1         
+Interesting          Other           -               1         
+The                  Other           -               1         
+marriage             Other           -               1         
+Armstrong            Other           -               1         
+with                 Other           -               1         
+the                  Other           -               1         
+familiar             Other           -               1         
+differences          Other           -               1         
+jeopardy             Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump Administration Wrongly Impounded Infrastructure Aid, Watchdog Finds
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trump                Persona         Apellido        2         
+Aid                  Other           -               1         
+government           Other           -               1         
+a                    Other           -               1         
+constitutional       Other           -               1         
+as                   Other           -               1         
+powers               Other           -               1         
+nations              Other           -               1         
+purse                Other           -               1         
+strings              Other           -               1         
+--------------------------------------------------------------------------
+Título: Winners of Trump’s Memecoin Contest Begin to Gather for Dinner
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Winners              Other           -               1         
+of                   Other           -               2         
+Contest              Other           -               1         
+sale                 Other           -               1         
+investors            Other           -               1         
+in                   Other           -               1         
+digital              Other           -               1         
+coin                 Other           -               1         
+has                  Other           -               1         
+been                 Other           -               1         
+assailed             Other           -               1         
+by                   Other           -               1         
+Democrats            Other           -               1         
+and                  Other           -               1         
+some                 Other           -               1         
+Republicans          Other           -               1         
+as                   Other           -               1         
+--------------------------------------------------------------------------
+Título: Have You Seen Evidence of Trade Crime? We Want to Hear From You.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+You                  Other           -               2         
+Seen                 Other           -               1         
+Evidence             Other           -               1         
+of                   Other           -               2         
+Crime                Other           -               1         
+We                   Other           -               1         
+to                   Other           -               3         
+Hear                 Other           -               1         
+From                 Other           -               1         
+The                  Other           -               1         
+New                  Other           -               1         
+Times                Other           -               1         
+talk                 Other           -               1         
+employees            Other           -               1         
+who                  Other           -               1         
+evidence             Other           -               1         
+tariff               Other           -               1         
+--------------------------------------------------------------------------
+Título: China’s BYD Outsells Tesla in Europe for First Time
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Chinas               Other           -               1         
+Europe               Other           -               1         
+for                  Other           -               2         
+First                Other           -               1         
+Time                 Other           -               1         
+Despite              Other           -               1         
+the                  Other           -               2         
+Chinese              Other           -               1         
+leapfrogged          Other           -               1         
+April                Other           -               1         
+what                 Other           -               1         
+watershed            Other           -               1         
+moment               Other           -               1         
+--------------------------------------------------------------------------
+Título: The House Passed Trump’s Megabill. Bond Investors Are Worried.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+The                  Other           -               1         
+House                Other           -               1         
+Passed               Other           -               1         
+Trumps               Other           -               1         
+Megabill             Other           -               1         
+Republicans          Other           -               1         
+brought              Other           -               1         
+the                  Other           -               2         
+to                   Other           -               1         
+reality              Other           -               1         
+Street               Other           -               1         
+remains              Other           -               1         
+about                Other           -               1         
+fiscal               Other           -               1         
+--------------------------------------------------------------------------
+Título: Deepfake Laws Bring Prosecution and Penalties, but Also Pushback
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Deepfake             Other           -               1         
+Laws                 Other           -               1         
+Bring                Other           -               1         
+Prosecution          Other           -               1         
+and                  Other           -               2         
+but                  Other           -               1         
+Pushback             Other           -               1         
+of                   Other           -               2         
+AI-related           Other           -               1         
+the                  Other           -               2         
+two                  Other           -               1         
+years                Other           -               1         
+fines                Other           -               1         
+incarceration        Other           -               1         
+legal                Other           -               1         
+from                 Other           -               1         
+likes                Other           -               1         
+Musk                 Persona         Apellido        1         
+--------------------------------------------------------------------------
+Título: Southwest Airlines to Tighten Restrictions on Portable Batteries on Flights
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Southwest            Other           -               1         
+Airlines             Other           -               1         
+Restrictions         Other           -               1         
+Batteries            Other           -               1         
+carrier              Other           -               1         
+will                 Other           -               1         
+keep                 Other           -               1         
+lithium              Other           -               1         
+batteries            Other           -               1         
+in                   Other           -               3         
+order                Other           -               1         
+allow                Other           -               1         
+flight               Other           -               1         
+more                 Other           -               1         
+case                 Other           -               1         
+one                  Other           -               1         
+catches              Other           -               1         
+fire                 Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump’s Apple Threat Complicates India’s Tariff Negotiations
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trumps               Other           -               1         
+Apple                Organización    -               2         
+Threat               Other           -               1         
+Indias               Other           -               1         
+Tariff               Other           -               1         
+and                  Other           -               2         
+India                Other           -               2         
+have                 Other           -               1         
+of                   Other           -               1         
+against              Other           -               1         
+China                Other           -               1         
+sees                 Other           -               1         
+as                   Other           -               1         
+a                    Other           -               1         
+To                   Other           -               1         
+President            Other           -               1         
+Trump                Persona         Apellido        1         
+like                 Other           -               1         
+--------------------------------------------------------------------------
+Título: Laurene Powell Jobs Cuts 10% of Jobs at Emerson Collective
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Jobs                 Other           -               3         
+Cuts                 Other           -               1         
+10%                  Other           -               1         
+of                   Other           -               1         
+at                   Other           -               1         
+Collective           Other           -               1         
+Ms                   Other           -               1         
+her                  Other           -               2         
+needed               Other           -               1         
+to                   Other           -               2         
+practice             Other           -               1         
+more                 Other           -               1         
+who                  Other           -               1         
+heard                Other           -               1         
+--------------------------------------------------------------------------
+Título: A.I.-Generated Reading List in Chicago Sun-Times Recommends Nonexistent Books
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+AI-Generated         Other           -               1         
+Reading              Other           -               1         
+Sun-Times            Other           -               2         
+Nonexistent          Other           -               1         
+Books                Other           -               1         
+A                    Other           -               1         
+insert               Other           -               1         
+recommended          Other           -               1         
+made-up              Other           -               1         
+real                 Other           -               1         
+such                 Other           -               1         
+as                   Other           -               1         
+Allende              Other           -               1         
+Delia                Other           -               1         
+Philadelphia         Other           -               1         
+Inquirer             Other           -               1         
+have                 Other           -               1         
+apologized           Other           -               1         
+--------------------------------------------------------------------------
+Título: How ‘No Tax on Tips’ Will Affect Waiters, Drivers and Diners
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+How                  Other           -               1         
+No                   Other           -               1         
+Will                 Other           -               1         
+Affect               Other           -               1         
+Waiters              Other           -               1         
+Drivers              Other           -               1         
+and                  Other           -               1         
+The                  Other           -               1         
+budget               Other           -               1         
+bill                 Other           -               1         
+the                  Other           -               1         
+House                Other           -               1         
+promises             Other           -               1         
+to                   Other           -               1         
+many                 Other           -               1         
+but                  Other           -               1         
+some                 Other           -               1         
+unclear              Other           -               1         
+--------------------------------------------------------------------------
+Título: American Breakfast Cereals Are Becoming Less Healthy, Study Finds
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Breakfast            Other           -               1         
+Are                  Other           -               1         
+Becoming             Other           -               1         
+Study                Other           -               1         
+Finds                Other           -               1         
+increasing           Other           -               1         
+of                   Other           -               2         
+sugar                Other           -               1         
+fat                  Other           -               1         
+and                  Other           -               3         
+decreasing           Other           -               1         
+--------------------------------------------------------------------------
+Título: Republican Bill Could Set Off Global Tax Fight
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Bill                 Persona         Nombre          1         
+Off                  Other           -               1         
+Tax                  Other           -               1         
+foreign              Other           -               1         
+companies            Other           -               1         
+operating            Other           -               1         
+US                   Other           -               1         
+could                Other           -               1         
+door                 Other           -               1         
+broader              Other           -               1         
+--------------------------------------------------------------------------
+Título: Monroe Milstein, Burlington Coat Factory Founder, Dies at 98
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Milstein             Other           -               1         
+Factory              Other           -               1         
+Founder              Other           -               1         
+at                   Other           -               1         
+98                   Other           -               1         
+was                  Other           -               1         
+exactly              Other           -               1         
+rags-to-riches       Other           -               1         
+made                 Other           -               1         
+from                 Other           -               1         
+an                   Other           -               1         
+down                 Other           -               1         
+in                   Other           -               1         
+--------------------------------------------------------------------------
+Título: CEOs Are Trying to Avoid Trump’s Ire as Tariffs Hit Their Businesses
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Are                  Other           -               1         
+Trying               Other           -               1         
+to                   Other           -               4         
+Trumps               Other           -               1         
+Ire                  Other           -               1         
+Hit                  Other           -               1         
+Their                Other           -               1         
+Public               Other           -               1         
+are                  Other           -               2         
+obligated            Other           -               1         
+tell                 Other           -               1         
+how                  Other           -               1         
+could                Other           -               1         
+corporate            Other           -               1         
+But                  Other           -               1         
+some                 Other           -               1         
+trying               Other           -               1         
+do                   Other           -               1         
+euphemisms           Other           -               1         
+avoid                Other           -               1         
+--------------------------------------------------------------------------
+Título: Should I Retire if My Co-Workers Are Facing Layoffs?
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Should               Other           -               1         
+Retire               Other           -               1         
+if                   Other           -               1         
+My                   Other           -               1         
+Are                  Other           -               1         
+Im                   Other           -               1         
+eligible             Other           -               1         
+but                  Other           -               1         
+Can                  Other           -               1         
+keep                 Other           -               1         
+working              Other           -               1         
+--------------------------------------------------------------------------
+Título: British Retailer M&S Says Cyberattack Will Cost It $400 Million
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+British              Other           -               1         
+Retailer             Other           -               1         
+M&S                  Other           -               1         
+Says                 Other           -               1         
+Cyberattack          Other           -               1         
+Cost                 Other           -               1         
+It                   Other           -               1         
+$400                 Other           -               1         
+Million              Other           -               1         
+it                   Other           -               1         
+would                Other           -               1         
+take                 Other           -               1         
+several              Other           -               1         
+weeks                Other           -               1         
+to                   Other           -               3         
+resolve              Other           -               1         
+relating             Other           -               1         
+attack               Other           -               1         
+which                Other           -               1         
+light                Other           -               1         
+last                 Other           -               1         
+--------------------------------------------------------------------------
+Título: The Last Lucille Roberts
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+The                  Other           -               1         
+Last                 Other           -               1         
+fitness              Other           -               1         
+empire               Other           -               1         
+the                  Other           -               1         
+of                   Other           -               1         
+a                    Other           -               2         
+space                Other           -               1         
+women                Other           -               1         
+still                Other           -               1         
+sweating             Other           -               1         
+workouts             Other           -               1         
+gym                  Other           -               1         
+Queens               Other           -               1         
+--------------------------------------------------------------------------
+Título: A Blood Test for Alzheimer’s: What to Know
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+A                    Other           -               1         
+Blood                Other           -               1         
+What                 Other           -               1         
+The                  Other           -               1         
+may                  Other           -               1         
+easier               Other           -               1         
+whether              Other           -               1         
+people               Other           -               1         
+with                 Other           -               1         
+and                  Other           -               1         
+thinking             Other           -               1         
+not                  Other           -               1         
+--------------------------------------------------------------------------
+Título: Target Says Sales Fell Short In a ‘Challenging’ Economy
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Says                 Other           -               1         
+Sales                Other           -               1         
+Fell                 Other           -               1         
+Challenging          Other           -               1         
+retailers            Other           -               1         
+fell                 Other           -               1         
+expectations         Other           -               1         
+and                  Other           -               2         
+slashed              Other           -               1         
+its                  Other           -               2         
+forecast             Other           -               1         
+citing               Other           -               1         
+challenging          Other           -               1         
+over                 Other           -               1         
+policies             Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump’s Tax Policy Collides with Market Reality
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trumps               Other           -               1         
+Tax                  Other           -               1         
+Collides             Other           -               1         
+Market               Other           -               1         
+Another              Other           -               1         
+bond                 Other           -               1         
+lawmakers            Other           -               1         
+tricky               Other           -               1         
+as                   Other           -               1         
+they                 Other           -               1         
+for                  Other           -               1         
+cuts                 Other           -               1         
+could                Other           -               1         
+drastically          Other           -               1         
+swell                Other           -               1         
+debt                 Other           -               1         
+--------------------------------------------------------------------------
+Título: Why Washington’s Huge Tax Bill Is Worrying Bond Investors
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Why                  Other           -               1         
+Tax                  Other           -               2         
+Bill                 Persona         Nombre          1         
+Is                   Other           -               1         
+Investors            Other           -               1         
+are                  Other           -               1         
+amplifying           Other           -               1         
+debt                 Other           -               1         
+deficit              Other           -               1         
+concerns             Other           -               1         
+--------------------------------------------------------------------------
+Título: ‘Lilo & Stitch’: How a Fuzzy Blue Alien Became a Disney Cash Cow
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Lilo                 Other           -               1         
+&                    Other           -               1         
+Stitch               Other           -               2         
+a                    Other           -               2         
+Fuzzy                Other           -               1         
+Blue                 Other           -               1         
+Alien                Other           -               1         
+Cash                 Other           -               1         
+Cow                  Other           -               1         
+Elsa                 Other           -               1         
+recent               Other           -               1         
+one                  Other           -               1         
+popular              Other           -               1         
+characters           Other           -               1         
+--------------------------------------------------------------------------
+Título: Will Writing Survive A.I.? The Media Startup Every Is Betting on It. 
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Survive              Other           -               1         
+Media                Other           -               1         
+Startup              Other           -               1         
+Every                Other           -               2         
+Betting              Other           -               1         
+on                   Other           -               2         
+                     Other           -               1         
+start-up             Other           -               1         
+its                  Other           -               1         
+business             Other           -               1         
+intelligence         Other           -               1         
+and                  Other           -               1         
+raised               Other           -               1         
+$2                   Other           -               1         
+from                 Other           -               1         
+Hoffman              Other           -               1         
+founder              Other           -               1         
+of                   Other           -               1         
+--------------------------------------------------------------------------
+Título: What if Making Cartoons Becomes 90% Cheaper?
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Making               Other           -               1         
+Cartoons             Other           -               1         
+Becomes              Other           -               1         
+has                  Other           -               1         
+yet                  Other           -               1         
+to                   Other           -               2         
+is                   Other           -               1         
+big                  Other           -               1         
+animation            Other           -               1         
+--------------------------------------------------------------------------
+Título: Nvidia’s Chief Says U.S. Chip Controls on China Have Backfired
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Nvidias              Other           -               1         
+Chief                Other           -               1         
+US                   Other           -               1         
+Chip                 Other           -               1         
+Have                 Other           -               1         
+Jensen               Other           -               1         
+chipmakers           Other           -               1         
+executive            Other           -               1         
+said                 Other           -               1         
+cut                  Other           -               1         
+off                  Other           -               1         
+flow                 Other           -               1         
+of                   Other           -               1         
+AI                   Other           -               1         
+development          Other           -               1         
+--------------------------------------------------------------------------
+Título: Fortnite Returns to Apple’s App Store After Scoring a Legal Victory
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+App                  Other           -               2         
+Scoring              Other           -               1         
+a                    Other           -               2         
+Victory              Other           -               1         
+Apple                Organización    -               1         
+kicked               Other           -               1         
+nearly               Other           -               1         
+five                 Other           -               1         
+prompting            Other           -               1         
+court                Other           -               1         
+was                  Other           -               1         
+on                   Other           -               1         
+--------------------------------------------------------------------------
+Título: How Are Trump’s Tariffs Affecting Your Business? We Want to Hear About It.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Are                  Other           -               1         
+Trumps               Other           -               2         
+Affecting            Other           -               1         
+Business             Other           -               1         
+We                   Other           -               1         
+Want                 Other           -               1         
+to                   Other           -               3         
+About                Other           -               1         
+It                   Other           -               1         
+New                  Other           -               1         
+York                 Other           -               1         
+Times                Other           -               1         
+talk                 Other           -               1         
+trade                Other           -               1         
+--------------------------------------------------------------------------
+Título: French Government and Nestlé Accused of Cover-Up in Perrier Water Scandal
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Government           Other           -               1         
+and                  Other           -               2         
+Nestlé               Other           -               3         
+of                   Other           -               3         
+Cover-Up             Other           -               1         
+Perrier              Other           -               2         
+Water                Other           -               1         
+inquiry              Other           -               1         
+found                Other           -               1         
+that                 Other           -               2         
+companys             Other           -               1         
+filtering            Other           -               1         
+head                 Other           -               1         
+has                  Other           -               1         
+human                Other           -               1         
+--------------------------------------------------------------------------
+Título: Everyone is Moving to Chengdu. What Does That Say About China’s Economy?
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Everyone             Other           -               1         
+is                   Other           -               1         
+to                   Other           -               1         
+Chengdu              Other           -               2         
+That                 Other           -               1         
+Say                  Other           -               1         
+About                Other           -               1         
+Chinas               Other           -               2         
+Economy              Other           -               1         
+Once                 Other           -               1         
+for                  Other           -               1         
+its                  Other           -               1         
+slower               Other           -               1         
+pace                 Other           -               1         
+surging              Other           -               1         
+booming              Other           -               1         
+real                 Other           -               1         
+market               Other           -               1         
+workers              Other           -               1         
+major                Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump Scolded Companies for Raising Prices. Do They Have a Choice?
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trump                Persona         Apellido        1         
+for                  Other           -               1         
+Raising              Other           -               1         
+Do                   Other           -               1         
+Have                 Other           -               1         
+a                    Other           -               2         
+Choice               Other           -               1         
+Economists           Other           -               1         
+companies            Other           -               1         
+generally            Other           -               1         
+pass                 Other           -               1         
+along                Other           -               1         
+the                  Other           -               3         
+cost                 Other           -               1         
+tariffs              Other           -               1         
+But                  Other           -               1         
+and                  Other           -               1         
+right                Other           -               1         
+point                Other           -               1         
+--------------------------------------------------------------------------
+Título: Are You a European in a Housing Crunch? We Want to Hear From You.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Are                  Other           -               1         
+You                  Other           -               2         
+European             Other           -               1         
+From                 Other           -               1         
+us                   Other           -               1         
+crisis               Other           -               1         
+Europe               Other           -               1         
+we                   Other           -               1         
+want                 Other           -               1         
+are                  Other           -               3         
+dealing              Other           -               1         
+with                 Other           -               1         
+affecting            Other           -               1         
+your                 Other           -               1         
+community            Other           -               1         
+solved               Other           -               1         
+--------------------------------------------------------------------------
+Título: G7 Officials Gather Amid Headwinds From Trump’s Trade War
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+G7                   Other           -               2         
+Officials            Other           -               1         
+Gather               Other           -               1         
+Amid                 Other           -               1         
+Headwinds            Other           -               1         
+Treasury             Other           -               1         
+Scott                Other           -               1         
+Bessent              Other           -               1         
+will                 Other           -               1         
+international        Other           -               1         
+finance              Other           -               1         
+ministers            Other           -               1         
+meeting              Other           -               1         
+Canada               Other           -               1         
+--------------------------------------------------------------------------
+Título: With a New Fair in Qatar, Art Basel Branches Out in the Mideast
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+New                  Other           -               1         
+in                   Other           -               2         
+Qatar                Other           -               1         
+Out                  Other           -               1         
+the                  Other           -               3         
+Because              Other           -               1         
+of                   Other           -               1         
+enormous             Other           -               1         
+long                 Other           -               1         
+been                 Other           -               1         
+viewed               Other           -               1         
+by                   Other           -               1         
+international        Other           -               1         
+art                  Other           -               1         
+trade                Other           -               1         
+as                   Other           -               1         
+market               Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump’s Trade War and GOP Budget Bill Fuel Investor Anxiety
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trumps               Other           -               2         
+Trade                Other           -               1         
+War                  Other           -               1         
+and                  Other           -               1         
+GOP                  Other           -               1         
+Budget               Other           -               1         
+Fuel                 Other           -               1         
+Investor             Other           -               1         
+Anxiety              Other           -               1         
+burned               Other           -               1         
+President            Other           -               1         
+trade                Other           -               1         
+contend              Other           -               1         
+a                    Other           -               1         
+spending             Other           -               1         
+that                 Other           -               1         
+risks                Other           -               1         
+swelling             Other           -               1         
+federal              Other           -               1         
+deficit              Other           -               1         
+--------------------------------------------------------------------------
+Título: Billy Long, Trump’s Pick to Lead IRS, Promoted Nonexistent Tax Credit
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Billy                Other           -               2         
+Long                 Other           -               1         
+Trumps               Other           -               1         
+IRS                  Other           -               1         
+Promoted             Other           -               1         
+Tax                  Other           -               1         
+Credit               Other           -               1         
+effort               Other           -               1         
+the                  Other           -               1         
+along                Other           -               1         
+a                    Other           -               1         
+pandemic-era         Other           -               1         
+during               Other           -               1         
+hearing              Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump’s Gulf Trip Also Brought Benefits to Elon Musk
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trumps               Other           -               2         
+Gulf                 Other           -               2         
+Brought              Other           -               1         
+Benefits             Other           -               1         
+to                   Other           -               1         
+Musk                 Persona         Apellido        1         
+richest              Other           -               1         
+man                  Other           -               1         
+deals                Other           -               1         
+as                   Other           -               1         
+along                Other           -               1         
+on                   Other           -               1         
+President            Other           -               1         
+tour                 Other           -               1         
+of                   Other           -               1         
+the                  Other           -               1         
+--------------------------------------------------------------------------
+Título: Memorial Day Weekend: Tips on Travel Delays, Cancellations and More
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Tips                 Other           -               1         
+on                   Other           -               1         
+Travel               Other           -               1         
+Cancellations        Other           -               1         
+More                 Other           -               1         
+airports             Other           -               1         
+airlines             Other           -               1         
+experiencing         Other           -               1         
+cancellations        Other           -               1         
+shortfalls           Other           -               1         
+heres                Other           -               1         
+what                 Other           -               1         
+know                 Other           -               1         
+before               Other           -               1         
+you                  Other           -               1         
+go                   Other           -               1         
+--------------------------------------------------------------------------
+Título: Chinese Battery Giant Surges in Hong Kong Market Debut
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Hong                 Other           -               1         
+Kong                 Other           -               1         
+Debut                Other           -               1         
+the                  Other           -               1         
+investors            Other           -               1         
+were                 Other           -               1         
+its                  Other           -               1         
+stock                Other           -               1         
+a                    Other           -               1         
+continued            Other           -               1         
+--------------------------------------------------------------------------
+Título: Senate Advances Crypto Regulation Bill With Bipartisan Support
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Senate               Organización    -               1         
+Advances             Other           -               1         
+Bipartisan           Other           -               1         
+Democrats            Other           -               1         
+who                  Other           -               1         
+had                  Other           -               1         
+sided                Other           -               1         
+the                  Other           -               3         
+week                 Other           -               1         
+to                   Other           -               1         
+block                Other           -               1         
+over                 Other           -               1         
+concerns             Other           -               1         
+could                Other           -               1         
+objections           Other           -               1         
+They                 Other           -               1         
+regulating           Other           -               1         
+was                  Other           -               1         
+--------------------------------------------------------------------------
+Título: G.M. Stops Exporting Cars to China
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+GM                   Other           -               1         
+Stops                Other           -               1         
+Exporting            Other           -               1         
+The                  Other           -               1         
+relatively           Other           -               1         
+few                  Other           -               1         
+General              Other           -               1         
+there                Other           -               1         
+country              Other           -               1         
+--------------------------------------------------------------------------
+Título: 23andMe to Be Bought by Regeneron Pharmaceuticals, a Biotech Company, for $256 Million
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+23andMe              Other           -               2         
+to                   Other           -               2         
+Bought               Other           -               1         
+by                   Other           -               1         
+Biotech              Other           -               1         
+for                  Other           -               2         
+said                 Other           -               1         
+it                   Other           -               1         
+would                Other           -               2         
+acquire              Other           -               1         
+filed                Other           -               1         
+bankruptcy           Other           -               1         
+March                Other           -               1         
+and                  Other           -               1         
+consumer             Other           -               1         
+services             Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump Berates Walmart and Mattel for Warning About Tariff Price Increases
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trump                Persona         Apellido        1         
+for                  Other           -               1         
+About                Other           -               1         
+Tariff               Other           -               1         
+Price                Other           -               1         
+Increases            Other           -               1         
+The                  Other           -               1         
+saying               Other           -               1         
+it                   Other           -               1         
+should               Other           -               1         
+pass                 Other           -               1         
+on                   Other           -               1         
+customers            Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump Wants to Fulfill His ‘No Tax on Tips’ Promise. The Details Get Tricky.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Fulfill              Other           -               1         
+No                   Other           -               1         
+Tax                  Other           -               1         
+The                  Other           -               2         
+Details              Other           -               1         
+Get                  Other           -               1         
+Tricky               Other           -               1         
+but                  Other           -               1         
+benefits             Other           -               1         
+may                  Other           -               2         
+not                  Other           -               1         
+go                   Other           -               1         
+far                  Other           -               1         
+for                  Other           -               1         
+many                 Other           -               1         
+--------------------------------------------------------------------------
+Título: India Arrests an Academic for Antiwar Posts on Instagram
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+India                Other           -               1         
+an                   Other           -               1         
+for                  Other           -               1         
+Posts                Other           -               1         
+on                   Other           -               1         
+Instagram            Other           -               1         
+The                  Other           -               1         
+of                   Other           -               1         
+a                    Other           -               1         
+science              Other           -               1         
+leaders              Other           -               1         
+sensitivity          Other           -               1         
+to                   Other           -               1         
+the                  Other           -               2         
+fallout              Other           -               1         
+--------------------------------------------------------------------------
+Título: SPAC Deals Are Back, This Time With a Trump Bump
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Are                  Other           -               1         
+Back                 Other           -               1         
+With                 Other           -               1         
+Trump                Persona         Apellido        1         
+Bump                 Other           -               1         
+Trumps               Other           -               1         
+crypto               Other           -               1         
+entrepreneurs        Other           -               1         
+back                 Other           -               1         
+to                   Other           -               1         
+the                  Other           -               2         
+for                  Other           -               1         
+once-hot             Other           -               1         
+mostly               Other           -               1         
+vehicles             Other           -               1         
+purpose              Other           -               1         
+acquisition          Other           -               1         
+--------------------------------------------------------------------------
+Título: Spain Orders Airbnb to Take Down 66,000 Rental Listings
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Orders               Other           -               1         
+Take                 Other           -               1         
+Rental               Other           -               1         
+Listings             Other           -               1         
+a                    Other           -               2         
+on                   Other           -               1         
+tourist              Other           -               1         
+rentals              Other           -               1         
+painful              Other           -               1         
+crunch               Other           -               1         
+--------------------------------------------------------------------------
+Título: OpenAI Says It Will Build Massive New Data Center in the U.A.E.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+OpenAI               Organización    -               1         
+Says                 Other           -               1         
+Will                 Other           -               1         
+Massive              Other           -               1         
+New                  Other           -               1         
+Data                 Other           -               1         
+Center               Other           -               1         
+in                   Other           -               2         
+the                  Other           -               2         
+of                   Other           -               1         
+partnership          Other           -               1         
+G42                  Other           -               1         
+also                 Other           -               1         
+States               Other           -               1         
+--------------------------------------------------------------------------
+Título: OpenAI Unites With Jony Ive in $6.5 Billion Deal to Create A.I. Devices
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+OpenAI               Organización    -               2         
+With                 Other           -               1         
+Jony                 Other           -               1         
+Ive                  Other           -               2         
+$65                  Other           -               1         
+Billion              Other           -               1         
+Create               Other           -               1         
+AI                   Other           -               1         
+buying               Other           -               1         
+IO                   Other           -               1         
+a                    Other           -               2         
+start-up             Other           -               1         
+Mr                   Other           -               1         
+the                  Other           -               2         
+usher                Other           -               1         
+new                  Other           -               1         
+artificial           Other           -               1         
+hardware             Other           -               1         
+--------------------------------------------------------------------------
+Título: Deepfake Laws Bring Prosecution and Penalties, but Also Pushback
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+and                  Other           -               2         
+Penalties            Other           -               1         
+but                  Other           -               1         
+Also                 Other           -               1         
+Dozens               Other           -               1         
+regulations          Other           -               1         
+enacted              Other           -               1         
+in                   Other           -               1         
+the                  Other           -               2         
+lead                 Other           -               1         
+to                   Other           -               1         
+fines                Other           -               1         
+incarceration        Other           -               1         
+from                 Other           -               1         
+Elon                 Persona         Nombre          1         
+Musk                 Persona         Apellido        1         
+--------------------------------------------------------------------------
+Título: Here’s What Meta Argued to Fend Off Monopoly Claims in Landmark Trial
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Heres                Other           -               1         
+What                 Other           -               1         
+Fend                 Other           -               1         
+Monopoly             Other           -               1         
+The                  Other           -               1         
+media                Other           -               1         
+only                 Other           -               1         
+a                    Other           -               1         
+it                   Other           -               2         
+sought               Other           -               1         
+prove                Other           -               1         
+WhatsApp             Other           -               1         
+acquiring            Other           -               1         
+--------------------------------------------------------------------------
+Título: FTC Is Investigating Liberal Group Media Matters
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Is                   Other           -               1         
+Investigating        Other           -               1         
+Group                Other           -               1         
+Matters              Other           -               1         
+who                  Other           -               1         
+owns                 Other           -               1         
+X                    Other           -               1         
+previously           Other           -               1         
+liberal              Other           -               1         
+group                Other           -               1         
+it                   Other           -               1         
+to                   Other           -               1         
+damage               Other           -               1         
+his                  Other           -               1         
+companys             Other           -               1         
+relationship         Other           -               1         
+--------------------------------------------------------------------------
+Título: Laurene Powell Jobs Cuts 10% of Jobs at Emerson Collective
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Powell               Other           -               2         
+Jobs                 Other           -               3         
+has                  Other           -               1         
+said                 Other           -               1         
+philanthropy         Other           -               1         
+needed               Other           -               1         
+to                   Other           -               2         
+practice             Other           -               1         
+more                 Other           -               1         
+austerity            Other           -               1         
+remarks              Other           -               1         
+--------------------------------------------------------------------------
+Título: A.I.-Generated Reading List in Chicago Sun-Times Recommends Nonexistent Books
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+AI-Generated         Other           -               1         
+Reading              Other           -               1         
+List                 Other           -               1         
+in                   Other           -               1         
+Chicago              Other           -               1         
+Sun-Times            Other           -               2         
+Books                Other           -               1         
+reading              Other           -               1         
+insert               Other           -               1         
+recommended          Other           -               1         
+titles               Other           -               1         
+authors              Other           -               1         
+such                 Other           -               1         
+Isabel               Other           -               1         
+and                  Other           -               2         
+Delia                Other           -               1         
+Owens                Other           -               1         
+The                  Other           -               2         
+Philadelphia         Other           -               1         
+--------------------------------------------------------------------------
+Título: British Retailer M&S Says Cyberattack Will Cost It $400 Million
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+British              Other           -               1         
+Retailer             Other           -               1         
+M&S                  Other           -               1         
+Says                 Other           -               1         
+$400                 Other           -               1         
+also                 Other           -               1         
+said                 Other           -               1         
+it                   Other           -               1         
+would                Other           -               1         
+take                 Other           -               1         
+several              Other           -               1         
+weeks                Other           -               1         
+resolve              Other           -               1         
+issues               Other           -               1         
+attack               Other           -               1         
+came                 Other           -               1         
+--------------------------------------------------------------------------
+Título: Fortnite Returns to Apple’s App Store After Scoring a Legal Victory
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Returns              Other           -               1         
+to                   Other           -               1         
+App                  Other           -               2         
+Store                Other           -               2         
+Scoring              Other           -               1         
+Legal                Other           -               1         
+Apple                Organización    -               1         
+the                  Other           -               2         
+five                 Other           -               1         
+ago                  Other           -               1         
+court                Other           -               1         
+partially            Other           -               1         
+resolved             Other           -               1         
+on                   Other           -               1         
+--------------------------------------------------------------------------
+Título: Fortnite’s Darth Vader Is A.I.-Powered. Voice Actors Are Rebelling.
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Darth                Other           -               1         
+AI-Powered           Other           -               1         
+Voice                Other           -               1         
+Are                  Other           -               1         
+Rebelling            Other           -               1         
+that                 Other           -               1         
+game                 Other           -               1         
+summer               Other           -               1         
+has                  Other           -               1         
+an                   Other           -               1         
+unfair               Other           -               1         
+charge               Other           -               1         
+Games                Other           -               1         
+Fortnite             Other           -               1         
+--------------------------------------------------------------------------
+Título: Google Unveils ‘A.I. Mode’ Chatbot, Signaling a New Era for Search
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+AI                   Other           -               1         
+Chatbot              Other           -               1         
+a                    Other           -               1         
+for                  Other           -               1         
+giant                Other           -               1         
+is                   Other           -               1         
+its                  Other           -               2         
+in                   Other           -               1         
+artificial           Other           -               1         
+adding               Other           -               1         
+interactive          Other           -               1         
+flagship             Other           -               1         
+product              Other           -               1         
+--------------------------------------------------------------------------
+Título: Elon Musk Plans ‘a Lot Less’ Spending as He Edges Away From Politics
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Plans                Other           -               1         
+a                    Other           -               1         
+Lot                  Other           -               1         
+Less                 Other           -               1         
+He                   Other           -               2         
+Edges                Other           -               1         
+From                 Other           -               1         
+Politics             Other           -               1         
+spent                Other           -               1         
+hundreds             Other           -               1         
+millions             Other           -               1         
+But                  Other           -               1         
+hes                  Other           -               1         
+less                 Other           -               3         
+Washington           Other           -               1         
+hell                 Other           -               1         
+spend                Other           -               1         
+future               Other           -               1         
+about                Other           -               1         
+social               Other           -               1         
+media                Other           -               1         
+--------------------------------------------------------------------------
+Título: Trump’s Gulf Trip Also Brought Benefits to Elon Musk
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Trumps               Other           -               2         
+Also                 Other           -               1         
+to                   Other           -               1         
+The                  Other           -               1         
+worlds               Other           -               1         
+richest              Other           -               1         
+new                  Other           -               1         
+deals                Other           -               1         
+President            Other           -               1         
+of                   Other           -               1         
+--------------------------------------------------------------------------
+Título: G.M. Stops Exporting Cars to China
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+GM                   Other           -               1         
+Exporting            Other           -               1         
+to                   Other           -               1         
+China                Other           -               1         
+The                  Other           -               1         
+relatively           Other           -               1         
+vast                 Other           -               1         
+majority             Other           -               1         
+that                 Other           -               2         
+General              Other           -               1         
+Motors               Other           -               1         
+sells                Other           -               1         
+there                Other           -               1         
+are                  Other           -               1         
+made                 Other           -               1         
+in                   Other           -               1         
+country              Other           -               1         
+--------------------------------------------------------------------------
+Título: How Miami Schools Are Leading 100,000 Students Into the A.I. Future
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+How                  Other           -               1         
+Miami                Other           -               2         
+Students             Other           -               1         
+the                  Other           -               3         
+Future               Other           -               1         
+intelligence         Other           -               1         
+embracing            Other           -               1         
+tools                Other           -               1         
+shows                Other           -               1         
+--------------------------------------------------------------------------
+Título: How to Travel Without a Phone
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+a                    Other           -               3         
+Leaving              Other           -               1         
+device               Other           -               1         
+home                 Other           -               1         
+seem                 Other           -               1         
+but                  Other           -               1         
+can                  Other           -               1         
+with                 Other           -               1         
+--------------------------------------------------------------------------
+Título: Apple’s Alibaba A.I. Deal Provokes Washington’s Resistance
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Washingtons          Other           -               1         
+Resistance           Other           -               1         
+The                  Other           -               1         
+Trump                Persona         Apellido        1         
+and                  Other           -               1         
+congressional        Other           -               1         
+officials            Other           -               1         
+concerns             Other           -               1         
+about                Other           -               1         
+a                    Other           -               2         
+artificial           Other           -               1         
+on                   Other           -               1         
+iPhones              Other           -               1         
+--------------------------------------------------------------------------
+Título: Peter Lax, Pre-eminent Cold War Mathematician, Dies at 99
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Dies                 Other           -               1         
+As                   Other           -               1         
+the                  Other           -               3         
+age                  Other           -               1         
+saw                  Other           -               1         
+how                  Other           -               1         
+new                  Other           -               1         
+technology           Other           -               1         
+to                   Other           -               3         
+mathematics          Other           -               1         
+in                   Other           -               1         
+weapons              Other           -               1         
+weather              Other           -               1         
+--------------------------------------------------------------------------
+Título: Grok Chatbot’s ‘White Genocide’ Responses Blamed on xAI Employee
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Grok                 Other           -               2         
+White                Other           -               1         
+Responses            Other           -               1         
+Blamed               Other           -               1         
+on                   Other           -               1         
+the                  Other           -               2         
+operated             Other           -               1         
+by                   Other           -               1         
+Musks                Other           -               1         
+artificial           Other           -               1         
+intelligence         Other           -               1         
+company              Other           -               1         
+was                  Other           -               1         
+responses            Other           -               1         
+Africa               Other           -               1         
+to                   Other           -               1         
+--------------------------------------------------------------------------
+Título: OpenAI Unveils Codex, a New Tool for Computer Programmers
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+OpenAI               Organización    -               2         
+a                    Other           -               2         
+for                  Other           -               2         
+The                  Other           -               1         
+will                 Other           -               1         
+to                   Other           -               2         
+multiple             Other           -               1         
+at                   Other           -               1         
+time                 Other           -               1         
+company              Other           -               1         
+talks                Other           -               1         
+acquire              Other           -               1         
+coding               Other           -               1         
+billion              Other           -               1         
+--------------------------------------------------------------------------
+Título: Data Centers’ Hunger for Energy Could Raise All Electric Bills
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Data                 Other           -               1         
+Energy               Other           -               1         
+Could                Other           -               1         
+All                  Other           -               1         
+Electric             Other           -               1         
+Bills                Other           -               1         
+Individuals          Other           -               1         
+small                Other           -               1         
+bearing              Other           -               1         
+the                  Other           -               1         
+cost                 Other           -               1         
+grid                 Other           -               1         
+needed               Other           -               1         
+users                Other           -               1         
+a                    Other           -               1         
+report               Other           -               1         
+--------------------------------------------------------------------------
+Título: Ed Helms Answers Your Hard Questions
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Helms                Other           -               1         
+Hard                 Other           -               1         
+Questions            Other           -               1         
+of                   Other           -               1         
+Office               Other           -               1         
+questions            Other           -               1         
+--------------------------------------------------------------------------
+Título: Nine Federally Funded Scientific Breakthroughs That Changed Everything
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Nine                 Other           -               1         
+Breakthroughs        Other           -               1         
+That                 Other           -               1         
+Changed              Other           -               1         
+Everything           Other           -               1         
+The                  Other           -               1         
+US                   Other           -               1         
+slashing             Other           -               1         
+funding              Other           -               1         
+scientific           Other           -               1         
+decades              Other           -               1         
+some                 Other           -               1         
+what                 Other           -               1         
+those                Other           -               1         
+--------------------------------------------------------------------------
+Título: Why We’re Unlikely to Get Artificial General Intelligence Anytime Soon
+Nombre               Categoría       Subcategoría    Frecuencia
+--------------------------------------------------------------------------
+Were                 Other           -               1         
+Unlikely             Other           -               1         
+to                   Other           -               1         
+Get                  Other           -               1         
+Anytime              Other           -               1         
+Soon                 Other           -               1         
+titans               Other           -               1         
+say                  Other           -               1         
+artificial           Other           -               1         
+will                 Other           -               1         
+match                Other           -               1         
+they                 Other           -               1         
+underestimating      Other           -               1         

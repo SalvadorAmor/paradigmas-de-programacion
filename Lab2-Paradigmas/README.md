@@ -1,0 +1,1 @@
+# paradigmas25-g05-lab2

@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+      "lib/json.jar",
+      "spark-3.5.5-bin-hadoop3/jars/*.jar"
+    ]
+}

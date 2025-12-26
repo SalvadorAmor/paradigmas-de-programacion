@@ -1,0 +1,252 @@
+
+---------------------https://rss.nytimes.com/services/xml/rss/nyt/Business.xml---------------------
+
+Title: Trump Accuses China of Breaking Trade Truce
+Description: President Trump said that Beijing was not honoring the terms of a temporary agreement and warned of further confrontation.
+Publication Date: Fri, 30 May 2025 13:22:18 +0000
+Link: https://www.nytimes.com/2025/05/30/us/politics/trump-china-trade.html
+
+Title: Think You Don’t Need Flood Insurance? Think Again.
+Description: Inland areas have suffered severe flooding in recent years, experts note. And standard homeowner policies don’t cover flood damage.
+Publication Date: Fri, 30 May 2025 13:00:14 +0000
+Link: https://www.nytimes.com/2025/05/30/your-money/flood-insurance-homeowners-hurricanes.html
+
+Title: How Skateboarders Helped Rebuild San Francisco’s U.N. Plaza
+Description: Made quickly and with minimal fuss, a park for skateboarders revived a downtown site — and offered a few lessons for urban revitalization.
+Publication Date: Fri, 30 May 2025 13:11:19 +0000
+Link: https://www.nytimes.com/2025/05/30/business/economy/san-francisco-skateboarding-un-plaza.html
+
+Title: We Are Witnessing the Bond Market’s Power to Intimidate
+Description: Gaping budget deficits, on-again-off-again tariff wars and now, soaring bond yields. No wonder the markets are jumpy, our columnist says.
+Publication Date: Fri, 30 May 2025 13:00:07 +0000
+Link: https://www.nytimes.com/2025/05/30/business/bond-yields-deficit-trade-trump.html
+
+Title: PCE Inflation Stayed Subdued in April Amid Trump’s Tariff Limbo
+Description: The Federal Reserve has put interest rate cuts on hold until it has more clarity about President Trump’s policies.
+Publication Date: Fri, 30 May 2025 13:04:56 +0000
+Link: https://www.nytimes.com/2025/05/30/business/fed-inflation-consumer-spending.html
+
+Title: What ‘Buy Now, Pay Later’ Defaults Say About the Consumer
+Description: An increase in deferred pay-later loans has raised alarms, as the Trump administration seeks to gut the agency tasked with policing the sector.
+Publication Date: Fri, 30 May 2025 11:08:55 +0000
+Link: https://www.nytimes.com/2025/05/30/business/dealbook/buy-now-pay-later-defaults.html
+
+Title: How to Find a Deal This Summer Amid a Weaker Dollar and Falling Airfares
+Description: How falling airfares and foreign exchange rates influence where to look for deals this summer.
+Publication Date: Fri, 30 May 2025 09:03:50 +0000
+Link: https://www.nytimes.com/2025/05/30/travel/dollar-airfares-deals.html
+
+Title: How Trump’s Regulatory Rollbacks Are Increasing Costs on Americans
+Description: A new DOGE tally claims that erasing rules on credit card fees, appliance standards and health insurance “saves the American people” money. Data show the opposite.
+Publication Date: Fri, 30 May 2025 09:02:09 +0000
+Link: https://www.nytimes.com/2025/05/30/us/politics/doge-cuts-elon-musk-trump.html
+
+Title: The Judge’s Data Dilemma in the Google Search Case
+Description: The question is how to fix Google’s monopoly. Is an order to force it to share data the solution?
+Publication Date: Fri, 30 May 2025 09:02:01 +0000
+Link: https://www.nytimes.com/2025/05/30/business/google-search-antitrust-data.html
+
+Title: Trump Taps Palantir to Compile Data on Americans
+Description: The Trump administration has expanded Palantir’s work with the government, spreading the company’s technology — which could easily merge data on Americans — throughout agencies.
+Publication Date: Fri, 30 May 2025 09:00:59 +0000
+Link: https://www.nytimes.com/2025/05/30/technology/trump-palantir-data-americans.html
+
+Title: Elon Musk Juggled Drugs and Family Drama on Trump’s Campaign Trail
+Description: As Mr. Musk entered President Trump’s orbit, his private life grew increasingly tumultuous and his drug use was more intense than previously known.
+Publication Date: Fri, 30 May 2025 11:08:36 +0000
+Link: https://www.nytimes.com/2025/05/30/us/elon-musk-drugs-children-trump.html
+
+Title: Don’t Call It a Side Hustle. These Americans Are ‘Polyworking.’
+Description: The number of people in the United States with multiple full- or part-time jobs climbed to over 8.9 million in March for the first time since 1994.
+Publication Date: Fri, 30 May 2025 09:00:12 +0000
+Link: https://www.nytimes.com/2025/05/30/business/polyworking-jobs-economy.html
+
+Title: Is Nippon Steel Finally About to Land U.S. Steel?
+Description: A planned merger of the Japanese and American giants, announced in 2023, has traveled through an election, two presidents and strong union opposition.
+Publication Date: Fri, 30 May 2025 04:00:20 +0000
+Link: https://www.nytimes.com/2025/05/30/business/nippon-steel-us-steel-trump.html
+
+Title: S.E.C. Drops Lawsuit Against Binance, a Crypto Exchange
+Description: The dismissal of charges against Binance and its founder, Changpeng Zhao, is the Trump administration’s latest pullback in cryptocurrency enforcement.
+Publication Date: Fri, 30 May 2025 00:08:23 +0000
+Link: https://www.nytimes.com/2025/05/29/business/sec-binance-lawsuit-dropped.html
+
+Title: Tariff Rulings Inject New Uncertainty Into Trump Trade Strategy
+Description: A court ruling invalidating President Trump’s sweeping tariffs was halted hours later, throwing into question the administration’s overall approach to trade.
+Publication Date: Fri, 30 May 2025 01:44:10 +0000
+Link: https://www.nytimes.com/2025/05/29/us/politics/trump-tariffs-trade-policy.html
+
+Title: Tariff Ruling Gives Businesses Hope, but They’re Soon Unmoored Again
+Description: Companies welcomed a court decision striking down President Trump’s tariffs. Then a stay of that ruling left no one breathing easy.
+Publication Date: Fri, 30 May 2025 03:23:02 +0000
+Link: https://www.nytimes.com/2025/05/29/business/economy/trump-tariffs-ruling-businesses.html
+
+Title: Trump Makes a New Push to ‘Decouple’ U.S. From China
+Description: Trump administration officials are getting a second chance to try to sever ties with China by starting a trade war, imposing export controls and revoking student visas.
+Publication Date: Thu, 29 May 2025 22:10:33 +0000
+Link: https://www.nytimes.com/2025/05/29/us/politics/trump-china-visas-tariffs.html
+
+Title: Williams to Revive Plans for N.Y. Natural Gas Pipelines
+Description: An energy company plans to revive pipelines that were blocked on environmental grounds, as President Trump pushes states on fossil fuel projects.
+Publication Date: Thu, 29 May 2025 21:28:18 +0000
+Link: https://www.nytimes.com/2025/05/29/business/energy-environment/constitution-pipeline-hochul-trump.html
+
+Title: Trump Criticizes the Fed in a Private Meeting With Powell
+Description: Jerome H. Powell stressed in his first meeting since the president returned to the White House that policy decisions would be “based solely on careful, objective and nonpolitical analysis.”
+Publication Date: Thu, 29 May 2025 19:40:01 +0000
+Link: https://www.nytimes.com/2025/05/29/us/politics/trump-powell-meeting-fed-economy.html
+
+Title: U.S. Cancels Contract With Moderna to Develop Bird Flu Vaccine
+Description: Health Secretary Robert F. Kennedy Jr. has repeatedly questioned the safety of mRNA technology, which is used in the company’s shot.
+Publication Date: Thu, 29 May 2025 18:40:39 +0000
+Link: https://www.nytimes.com/2025/05/29/health/moderna-trump-bird-flu-vaccine-contract.html
+
+Title: Oil Companies Are Sued Over Death of Woman in 2021 Heat Wave
+Description: Experts said it is the first wrongful death case targeting fossil fuel companies over their role in global warming.
+Publication Date: Fri, 30 May 2025 00:11:50 +0000
+Link: https://www.nytimes.com/2025/05/29/climate/oil-companies-wrongful-death-lawsuit-heat-dome.html
+
+Title: Supreme Court Curbs Scope of Environmental Reviews
+Description: The question for the justices was whether an agency had complied with a federal law by issuing a 3,600-page report on the impact of a proposed railway in Utah.
+Publication Date: Thu, 29 May 2025 15:56:54 +0000
+Link: https://www.nytimes.com/2025/05/29/us/politics/supreme-court-environmental-reviews.html
+
+Title: Victoria’s Secret Takes Down Website After Security Incident
+Description: The cyberattack disrupted online sales for days and sent the lingerie company’s share price lower.
+Publication Date: Thu, 29 May 2025 13:51:12 +0000
+Link: https://www.nytimes.com/2025/05/29/business/victorias-secret-security-incident-cyberattack.html
+
+Title: Court Tariffs Ruling Upends Trump’s Trade Strategy
+Description: The administration had made immediate appeals to allow the U.S. to keep imposing stiff levies, and said the Supreme Court needed to intervene.
+Publication Date: Thu, 29 May 2025 20:43:58 +0000
+Link: https://www.nytimes.com/2025/05/29/us/politics/trump-tariffs-trade-strategy.html
+
+Title: United Airlines Will Return to J.F.K. Through a Deal With JetBlue
+Description: The partnership comes after Newark’s airport, where United has a big hub, suffered long delays because of air traffic control problems.
+Publication Date: Thu, 29 May 2025 20:47:10 +0000
+Link: https://www.nytimes.com/2025/05/29/business/united-airlines-jetblue-jfk-newark.html
+
+Title: Fake My Run Is Tricking Strava While Trying to Make a Larger Point
+Description: The man behind a program that lets you trick apps like Strava with fake workouts is trying to make a larger point. “I feel like I’m poking at a very real problem,” he said.
+Publication Date: Thu, 29 May 2025 13:00:06 +0000
+Link: https://www.nytimes.com/2025/05/29/style/fake-my-run-strava.html
+
+Title: Amazon and The New York Times Announce an A.I. Licensing Deal
+Description: In 2023, The Times sued OpenAI and Microsoft for copyright infringement. Now its editorial content will appear across Amazon platforms.
+Publication Date: Thu, 29 May 2025 17:55:13 +0000
+Link: https://www.nytimes.com/2025/05/29/business/media/new-york-times-amazon-ai-licensing.html
+
+Title: Ray Dalio’s Prescription for Avoiding Fiscal Catastrophe
+Description: The hedge fund billionaire’s take on how to fix America’s fiscal woes is getting a warm reception in Washington, even as he suggests drastic changes.
+Publication Date: Thu, 29 May 2025 14:19:01 +0000
+Link: https://www.nytimes.com/2025/05/29/business/dealbook/dalio-deficit-taxes-interest-rates.html
+
+Title: Wall Street Hesitates to Cheer Court Ruling Blocking Tariffs
+Description: The ruling added to uncertainty facing companies and consumers, but investors were encouraged that it could slow momentum for a trade war that threatened economic and corporate growth.
+Publication Date: Thu, 29 May 2025 20:32:25 +0000
+Link: https://www.nytimes.com/2025/05/29/business/stocks-trump-tariffs.html
+
+Title: Export Controls Are Endangering the Fragile U.S.-China Truce
+Description: Just two and a half weeks after agreeing to suspend tariffs, both countries are using export controls to disrupt each other’s key industries.
+Publication Date: Fri, 30 May 2025 01:43:58 +0000
+Link: https://www.nytimes.com/2025/05/29/business/china-us-export-controls.html
+
+Title: The Techno-Futuristic Philosophy Behind Elon Musk’s Mania
+Description: From the White House to Mars, the tech billionaire has his sights set on the long term.
+Publication Date: Thu, 29 May 2025 20:40:23 +0000
+Link: https://www.nytimes.com/2025/05/29/business/elon-musk-longtermism-effective-altruism-doge.html
+
+Title: One Way to Sell Beer in Britain? Buy Into a Soccer Team.
+Description: An American microbrewery has made inroads in English pubs with a novel marketing strategy.
+Publication Date: Thu, 29 May 2025 09:00:32 +0000
+Link: https://www.nytimes.com/2025/05/29/business/walsall-fc-nofo-brewery.html
+
+Title: Toto’s Toilet Won Japan’s Heart. Can it Conquer the American Market?
+Description: Having conquered its home market, the Japanese toilet-maker Toto is selling more bidets in the United States. Toto’s president says not even tariffs will halt its advance.
+Publication Date: Thu, 29 May 2025 10:47:16 +0000
+Link: https://www.nytimes.com/2025/05/29/business/toto-toilet-japan-bidet.html
+
+Title: Elon Musk, Distanced From Trump, Says He’s Exiting Washington and DOGE
+Description: The billionaire has made clear he is frustrated with the obstacles he encountered as he tried to upend the federal bureaucracy.
+Publication Date: Thu, 29 May 2025 17:09:34 +0000
+Link: https://www.nytimes.com/2025/05/28/us/politics/elon-musk-trump-doge.html
+
+Title: Trump Tariffs Blocked by U.S. Court of International Trade
+Description: The U.S. Court of International Trade said the president had overstepped his authority in imposing his “reciprocal” tariffs globally, as well as levies on Canada and Mexico.
+Publication Date: Thu, 29 May 2025 01:52:24 +0000
+Link: https://www.nytimes.com/2025/05/28/business/trump-tariffs-blocked-federal-court.html
+
+Title: New Generation Is Loving Steve Madden After His ‘Cutting Room Floor’ Podcast
+Description: The shoe designer has had his share of controversies, but his blunt answers on a podcast have made him a man of the moment. “It’s nice to be appreciated,” he said.
+Publication Date: Wed, 28 May 2025 23:21:38 +0000
+Link: https://www.nytimes.com/2025/05/28/style/steve-madden-cutting-room-floor-podcast.html
+
+Title: U.S. Pauses Exports of Airplane and Semiconductor Technology to China
+Description: President Trump has stopped some critical products and technologies made only in the United States from flowing to China, flexing the government’s power over global supply chains.
+Publication Date: Thu, 29 May 2025 02:44:32 +0000
+Link: https://www.nytimes.com/2025/05/28/business/economy/jet-engine-chip-software-exports-to-china.html
+
+Title: Tom Robbins, Versatile Muckraker for The Village Voice, Dies at 76
+Description: He exposed corrupt officials and greedy landlords, and his reporting on prison violence was a finalist for the Pulitzer Prize.
+Publication Date: Wed, 28 May 2025 22:23:35 +0000
+Link: https://www.nytimes.com/2025/05/28/business/media/tom-robbins-dead.html
+
+Title: Fed ‘Well Positioned’ to Wait on Rate Cuts Even as Economic Risks Rise, Minutes Show
+Description: Officials at the Federal Reserve have adopted a wait-and-see approach to policy moves amid extreme uncertainty about the economic outlook.
+Publication Date: Wed, 28 May 2025 19:07:01 +0000
+Link: https://www.nytimes.com/2025/05/28/business/fed-interest-rates-inflation-tariffs.html
+
+Title: Trump’s Tariffs Turn Porsche’s Headwinds Into a ‘Violent Storm’
+Description: The storied sports car maker, which was facing challenges from China and slumping demand for electric cars, now has to grapple with tariffs from the Trump administration.
+Publication Date: Thu, 29 May 2025 15:04:29 +0000
+Link: https://www.nytimes.com/2025/05/28/business/porsche-tariffs-volkswagen-trump.html
+
+Title: Japan’s Debt, Now Twice the Size of Its Economy, Forces Hard Choices
+Description: Japan’s government faces pressure to curtail debt-fueled spending that some argue has staved off populist waves.
+Publication Date: Wed, 28 May 2025 18:01:50 +0000
+Link: https://www.nytimes.com/2025/05/28/business/japan-debt.html
+
+Title: The Allure (and Complications) of Trump’s “Golden Shares”
+Description: The White House would like some control of U.S. Steel if it approves its sale to Nippon Steel. Such deals could alter foreign investment in the United States.
+Publication Date: Wed, 28 May 2025 18:17:27 +0000
+Link: https://www.nytimes.com/2025/05/28/business/dealbook/us-steel-golden-share-us-investments.html
+
+Title: With Direct Flights From the U.S., Greenland Awaits More Tourists
+Description: Already in the geopolitical spotlight, Greenland prepares for new direct flights from the United States. In the capital of Nuuk, the expected tourism influx is both exciting and worrying.
+Publication Date: Thu, 29 May 2025 22:52:05 +0000
+Link: https://www.nytimes.com/2025/05/28/travel/greenland-says-visit-but-step-lightly-and-speak-softly.html
+
+Title: Doing Business in China Is Getting Harder, but Its Exports Are Hard to Resist
+Description: European companies operating in China say the market has become increasingly challenging because of weak economic demand and opaque government rules on business.
+Publication Date: Wed, 28 May 2025 18:09:23 +0000
+Link: https://www.nytimes.com/2025/05/28/business/europe-companies-china.html
+
+Title: Judge Strikes Down Trump Order Targeting WilmerHale Law Firm
+Description: A judge struck down an executive order targeting WilmerHale, in the latest victory for the handful of firms that have fought back against a Trump administration crackdown.
+Publication Date: Fri, 30 May 2025 01:43:41 +0000
+Link: https://www.nytimes.com/2025/05/27/us/politics/trump-law-firms-wilmerhale.html
+
+Title: SpaceX Starship Loses Control on Test Flight 9 as Rocket Re-enters Earth
+Description: Much was riding on Flight 9 for Elon Musk’s giant moon and Mars rocket after debris from January and March flights fell into the Atlantic Ocean, disrupting air travel.
+Publication Date: Wed, 28 May 2025 12:53:34 +0000
+Link: https://www.nytimes.com/2025/05/27/science/spacex-starship-launch-elon-musk-mars.html
+
+Title: French Crypto Chiefs Step Up Security After Violent Kidnappings
+Description: ​Big players in the crypto sector argue that new European cryptocurrency rules may be enabling recent abductions and are demanding changes and more security.
+Publication Date: Thu, 29 May 2025 12:26:01 +0000
+Link: https://www.nytimes.com/2025/05/27/world/europe/france-crypto-kidnappings.html
+
+Title: Republicans Urge Trump to Put New Sanctions on Russia Amid Ukraine Strikes
+Description: A group of G.O.P. senators has grown more vocal about urging penalties on Russia for its aggression against Ukraine, offering a counterpoint to President Trump’s hands-off stance.
+Publication Date: Tue, 27 May 2025 22:22:51 +0000
+Link: https://www.nytimes.com/2025/05/27/us/politics/trump-russia-ukraine-strikes.html
+
+Title: E.E.O.C. Tells State Regulators It Won’t Back Some Discrimination Claims
+Description: The E.E.O.C. said it would stop paying state and local civil rights agencies for claims from transgender employees or those based on “disparate impact.”
+Publication Date: Wed, 28 May 2025 15:33:00 +0000
+Link: https://www.nytimes.com/2025/05/27/business/eeoc-funding-states.html
+
+Title: Trump’s Tariffs Drive a Rise in Trade Crime
+Description: President Trump’s steep global tariffs have supercharged efforts to evade them. Some U.S. companies say the government is ill equipped to keep up.
+Publication Date: Thu, 29 May 2025 03:07:33 +0000
+Link: https://www.nytimes.com/2025/05/27/business/economy/trump-tariffs-trade-crime.html

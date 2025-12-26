@@ -1,0 +1,12 @@
+[
+    {
+        "url": "https://rss.nytimes.com/services/xml/rss/nyt/%s.xml",
+        "urlParams": ["Business", "Technology"],
+        "urlType": "rss"
+    },
+    {
+        "url": "http://feeds.codenewbie.org/cnpodcast.xml",
+        "urlParams": ["default"],
+        "urlType": "rss"
+    }
+]

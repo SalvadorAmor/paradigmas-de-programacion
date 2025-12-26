@@ -1,0 +1,8891 @@
+javac -source 11 -target 11 -cp "lib/json.jar:spark-3.5.5-bin-hadoop3/jars/*" -d bin src/subscription/Subscription.java src/subscription/SingleSubscription.java src/subscription/Counter.java src/parser/RssParser.java src/parser/RedditParser.java src/parser/GeneralParser.java src/parser/SubscriptionParser.java src/httpRequest/httpRequester.java src/feed/Article.java src/feed/Feed.java src/FeedReaderMain.java src/namedEntity/heuristic/QuickHeuristic.java src/namedEntity/heuristic/Heuristic.java src/namedEntity/heuristic/RandomHeuristic.java src/namedEntity/NamedEntity.java
+java -cp "bin:lib/json.jar:spark-3.5.5-bin-hadoop3/jars/*" FeedReaderMain -ne
+************* FeedReader version 1.0 *************
+S26E2: 1
+
+House: 9
+
+Ukrainian: 1
+
+Databases: 1
+
+Harness: 1
+
+Dave: 14
+
+Veterans: 2
+
+Feminism: 1
+
+Hilton: 1
+
+Visual: 19
+
+Auth: 1
+
+Kylas: 1
+
+Xena: 1
+
+Katacoda: 1
+
+Thats: 1
+
+S24E4: 1
+
+HyperCard: 1
+
+MINDSTORMS: 1
+
+"accidental: 2
+
+Initiative: 3
+
+MIT: 4
+
+Becoming: 1
+
+Challenges: 1
+
+HyperTalk: 1
+
+General: 11
+
+Handbook: 2
+
+Composer: 2
+
+Performance: 3
+
+Automated: 2
+
+Mozilla: 6
+
+Metaprogramming: 2
+
+LaToya: 3
+
+Lengstorf: 2
+
+33: 1
+
+Attached: 1
+
+8th: 2
+
+Rubber: 1
+
+Analysis: 1
+
+Submit: 1
+
+Docker: 7
+
+Pine: 1
+
+Datajam: 1
+
+Oscar: 2
+
+NIST: 1
+
+Carriage: 1
+
+Recently: 1
+
+Fortran: 2
+
+Algoo: 3
+
+Brené: 1
+
+Piwik: 1
+
+Triage: 2
+
+Cocktail: 1
+
+Death: 2
+
+Osborne: 1
+
+Digital: 10
+
+Bench: 1
+
+Rest: 1
+
+Principle: 1
+
+Delfin: 2
+
+Hits: 1
+
+S21E7: 1
+
+Yip: 2
+
+S18E7: 1
+
+Autoscaling: 1
+
+AI: 32
+
+VR: 6
+
+Heroku: 6
+
+Kristen: 4
+
+Jeffries: 3
+
+Swimelar: 1
+
+Judith: 4
+
+Cretaceous: 1
+
+Guggenberger: 2
+
+Passions: 1
+
+Scotts: 3
+
+Cook: 1
+
+Fight: 1
+
+S9E7: 1
+
+Neilson: 1
+
+Health: 8
+
+Regulating: 1
+
+Swarm: 1
+
+Auth0: 3
+
+Cassidy: 6
+
+Colt: 3
+
+S2E2: 1
+
+School: 22
+
+Combinator: 4
+
+Conference: 4
+
+Responsive: 2
+
+CodeLand: 9
+
+Hackathons: 2
+
+Tuple: 1
+
+Roweton: 1
+
+Latin: 2
+
+Cake: 2
+
+Zardoz: 1
+
+Joomla: 1
+
+Dropmark: 1
+
+Conf: 203
+
+Generative: 2
+
+Second: 2
+
+Tilde: 1
+
+Ebonie: 3
+
+Karma: 4
+
+Conduct: 2
+
+Sophie: 3
+
+Rapi: 7
+
+Sold: 1
+
+Media: 6
+
+Maggie: 1
+
+Arduino: 8
+
+STEAM: 1
+
+Braintree: 1
+
+Gems: 1
+
+S20E8: 1
+
+Sidekiq: 1
+
+Postss: 1
+
+Fonts: 1
+
+Ariana: 2
+
+Paper: 1
+
+CTA: 1
+
+Rework: 1
+
+Baratunde: 5
+
+Joking: 1
+
+Journey: 4
+
+Benedict: 1
+
+Rule: 2
+
+Peon: 4
+
+Among: 1
+
+Comics: 3
+
+Access: 2
+
+Afghanistan: 4
+
+Creator: 1
+
+Jessica: 7
+
+Program: 13
+
+Scripts: 1
+
+Discovery: 1
+
+Change: 2
+
+Advocacy: 1
+
+Capital: 5
+
+Staceys: 2
+
+SaaS: 1
+
+Joining: 4
+
+Paul: 12
+
+Rec: 4
+
+Prodigy: 1
+
+Bubble: 2
+
+OBS: 1
+
+Facial: 2
+
+66: 1
+
+Excellence: 3
+
+Energy: 1
+
+Linux: 13
+
+Train: 2
+
+NYC: 20
+
+$125000: 1
+
+FMOD: 1
+
+Feng: 2
+
+S27E1: 1
+
+Poly: 1
+
+Hour: 2
+
+Week: 4
+
+Dataquest: 1
+
+Runner: 2
+
+S25E3: 1
+
+Variable: 1
+
+One-on-Ones: 1
+
+Boomlet: 1
+
+Apart: 7
+
+Casper: 1
+
+Education: 7
+
+Uganda: 3
+
+Unix: 3
+
+FORTRAN: 1
+
+Ways: 1
+
+Automator: 1
+
+1995: 1
+
+Inside: 3
+
+Courteney: 5
+
+Pixar: 1
+
+Business: 5
+
+CoralNet: 1
+
+Query: 5
+
+Flowers: 1
+
+Lucky—its: 1
+
+NPR: 7
+
+Lauras: 2
+
+Aid: 1
+
+Interesting: 1
+
+Benefits: 1
+
+CS: 7
+
+Sandiego: 1
+
+Atlantic: 2
+
+Single: 2
+
+Layoffs: 1
+
+Companion: 3
+
+Caitlin: 2
+
+Chat: 1
+
+Stefis: 4
+
+NextJs: 1
+
+S8E8: 1
+
+48: 1
+
+Photoshop: 3
+
+Europeans: 2
+
+Rebelling: 1
+
+English: 1
+
+Bundler: 1
+
+Understanding: 2
+
+S17E8: 1
+
+Inclusion: 3
+
+Lara: 7
+
+99: 2
+
+Coding": 1
+
+Sitting: 1
+
+Dribbble: 1
+
+OpEd: 1
+
+Rooms: 1
+
+Element: 1
+
+AU: 1
+
+S12E1: 1
+
+Craig: 4
+
+Cross: 1
+
+Universiy: 1
+
+Security: 7
+
+President: 9
+
+Adams: 2
+
+Qualtrics: 1
+
+Fastai: 1
+
+Zach: 2
+
+Equal: 1
+
+Hope: 1
+
+Shell: 2
+
+PyATL: 1
+
+Canary: 1
+
+Camilles: 3
+
+Audience: 1
+
+Hui: 3
+
+Grand: 3
+
+Magical: 1
+
+Kiely: 1
+
+Qatari: 2
+
+Search: 4
+
+Eddy: 2
+
+Novel: 1
+
+RISD: 1
+
+Vatne: 2
+
+Sawhorse: 1
+
+Xie: 2
+
+Orsini: 1
+
+TechWomen: 2
+
+15: 3
+
+SQLite: 1
+
+Randall: 4
+
+SVG: 4
+
+COVID-19: 1
+
+Jerome: 3
+
+Safari: 1
+
+51: 1
+
+Mining: 1
+
+Powderkeg: 1
+
+Cancer: 3
+
+Picasso: 1
+
+Standout: 1
+
+Pau: 3
+
+$0: 1
+
+Starting: 1
+
+Heidari: 2
+
+Mutt: 1
+
+Ronesha: 4
+
+7-17: 1
+
+Burns: 3
+
+Solving: 1
+
+Tina: 2
+
+EmberJS: 6
+
+Workfront: 2
+
+DEI: 1
+
+Academy: 24
+
+C#: 20
+
+Sarahs: 1
+
+Kallaway: 2
+
+G7: 1
+
+Attack: 1
+
+Yet: 1
+
+Max: 3
+
+Southwest: 1
+
+S3E1: 1
+
+Tyler: 3
+
+Fellows: 1
+
+Not-So-Amateur: 1
+
+Massive: 1
+
+Umbrella: 1
+
+NeuroSpeculative: 2
+
+84: 1
+
+Advice: 2
+
+Ranch: 3
+
+Ups: 1
+
+Boolean: 2
+
+Wedge: 2
+
+Computers: 1
+
+Pedagogy: 1
+
+Later: 1
+
+ColdFusion: 2
+
+Schneeman: 2
+
+Wherewithall: 2
+
+CodeNewbies: 16
+
+Podium: 1
+
+Opher: 3
+
+Lewis: 3
+
+--: 3
+
+Invocation: 1
+
+Nadal: 2
+
+Shaving: 1
+
+Rosca: 2
+
+S10E3: 1
+
+July: 1
+
+Mambu: 2
+
+S11E2: 1
+
+S19E6: 1
+
+Jacks: 1
+
+Grunt: 1
+
+Helen: 1
+
+Point: 2
+
+Gatsby: 3
+
+Integration: 3
+
+Journalism: 3
+
+129: 1
+
+WorkSource: 1
+
+Geffens: 2
+
+Shawns: 2
+
+Technician: 1
+
+Zona: 2
+
+Talk: 9
+
+EC2: 2
+
+American: 6
+
+Dead: 2
+
+Products: 2
+
+Takes: 2
+
+Tariff: 6
+
+IBM: 10
+
+Danielle: 5
+
+Talent: 3
+
+Boba: 1
+
+S1E3: 1
+
+Flag: 1
+
+WebJoy: 2
+
+Rajan: 2
+
+Life: 6
+
+Oct: 2
+
+Applying: 1
+
+Seki: 1
+
+132: 1
+
+Sketch: 4
+
+Kravets: 1
+
+Vijayashanker: 2
+
+Browser: 2
+
+Learn: 22
+
+Nerdcore: 1
+
+Building: 10
+
+Pattern: 1
+
+Vanessas: 4
+
+Dojo: 1
+
+Degree: 1
+
+Privacy: 1
+
+Fowlers: 1
+
+Drew: 1
+
+Kenya: 1
+
+REST: 1
+
+Meekers: 1
+
+FrontPage: 3
+
+Tech@NYU: 1
+
+Computing: 4
+
+S22E6: 1
+
+Neopets: 6
+
+114: 1
+
+Error: 1
+
+AMD: 1
+
+S23E5: 1
+
+Intention: 1
+
+Axure: 1
+
+Lawton: 1
+
+Moon: 2
+
+S17E9: 1
+
+Style: 7
+
+S18E8: 1
+
+Concourse: 1
+
+Humu: 2
+
+Aurelian: 3
+
+Recipes: 1
+
+AdTech: 1
+
+App: 12
+
+Administrator: 1
+
+Nerdist: 1
+
+Myers-Briggs: 1
+
+Scalable: 3
+
+Luff: 2
+
+Service: 5
+
+Dashs: 1
+
+Liles: 2
+
+CoderDojo: 3
+
+Stitch: 1
+
+Liukas: 2
+
+Add: 1
+
+Sets: 2
+
+Maptime: 1
+
+Avoid: 1
+
+Friends: 2
+
+Coyier: 2
+
+CFP: 2
+
+Clinton: 1
+
+Mile: 2
+
+Krieger: 1
+
+Production: 1
+
+AltaVista: 2
+
+Daily: 6
+
+"On: 1
+
+May: 5
+
+Liaison: 1
+
+Hogan: 7
+
+ZAP: 1
+
+Opemipu: 1
+
+Matrix: 1
+
+Prosecution: 1
+
+Netscape: 2
+
+Methodist: 1
+
+Company: 1
+
+#100DaysOfCode: 5
+
+Cost: 1
+
+Hundreds: 1
+
+Tales: 5
+
+60s: 1
+
+StoryGraph: 1
+
+JrDev: 1
+
+Mars: 1
+
+Ack: 1
+
+CUNY: 1
+
+Beautiful: 1
+
+Tillman: 3
+
+Nov: 3
+
+_why: 1
+
+USO: 1
+
+Elastic: 3
+
+Epic: 1
+
+Nonexistent: 2
+
+Cascading: 5
+
+Dot: 2
+
+Medical: 2
+
+Ringly: 1
+
+S9E8: 1
+
+Mei: 1
+
+Hawkins: 2
+
+US-Vietnam: 1
+
+USDS: 1
+
+Race: 1
+
+Jupyter: 7
+
+S4E1: 1
+
+Seat: 2
+
+Poornima: 2
+
+Overcoming: 3
+
+Per: 1
+
+52: 1
+
+Sara: 4
+
+GenCyber: 1
+
+Cybercrime": 1
+
+Progress: 1
+
+Hop: 1
+
+SingleStore: 1
+
+Postgres: 1
+
+Techies: 1
+
+Oculus: 3
+
+VHS: 1
+
+AWS: 20
+
+Commodore: 4
+
+Puma: 1
+
+S3E2: 1
+
+Ronique: 1
+
+Cachefly: 1
+
+Mean: 1
+
+Diners: 1
+
+IDEO: 1
+
+Denvers: 1
+
+Vanderkam: 2
+
+DEV: 11
+
+Rehabilitation: 3
+
+Mentor: 1
+
+Cuts: 5
+
+Darth: 1
+
+Processors: 1
+
+Cool: 1
+
+Gopher: 1
+
+Stacoviak: 2
+
+Stellar: 4
+
+Code: 118
+
+Leemay: 3
+
+Opportunities: 1
+
+S25E4: 1
+
+67: 1
+
+Account: 1
+
+S21E8: 1
+
+Ev: 1
+
+Duck: 1
+
+Apples: 2
+
+Sentenced: 1
+
+License: 5
+
+Mesh: 1
+
+High-level: 1
+
+85: 1
+
+Relaxation: 1
+
+Aupont: 2
+
+Aimee: 3
+
+Stanford: 2
+
+Mbale: 1
+
+#BlackTechTwitter: 2
+
+S12E2: 1
+
+Theme: 1
+
+Kampala: 1
+
+Buriticá: 2
+
+Saujani: 1
+
+Shelter: 1
+
+Fund: 1
+
+Wood: 1
+
+Healthy: 1
+
+Spectrum: 1
+
+Technical: 14
+
+Instant: 1
+
+S2E3: 1
+
+Twitchtv: 1
+
+Hawrot: 1
+
+SD: 1
+
+WebGL: 2
+
+Frisk: 2
+
+NDS: 1
+
+Super-Group: 1
+
+Morales: 2
+
+Nelson: 1
+
+Outs: 1
+
+Bird: 2
+
+Discovering: 1
+
+WordPress: 19
+
+Would: 1
+
+Burp: 1
+
+GPT-3: 1
+
+S13E1: 1
+
+Tyranny: 1
+
+S1E4: 1
+
+Server-side: 1
+
+Javascript: 5
+
+DeepMinds: 1
+
+Amy: 7
+
+Authorization: 1
+
+Cartoons: 1
+
+Hackety: 3
+
+Nassery: 2
+
+Hilary: 1
+
+Syndrome: 9
+
+100: 4
+
+Scapegoating: 1
+
+Pushed: 1
+
+VCR: 1
+
+Mentoring: 3
+
+Jake: 1
+
+Not-Bootcamp: 1
+
+S11E3: 1
+
+Freddie: 1
+
+OpenDyslexic: 1
+
+Emergent: 2
+
+Extended: 1
+
+Determined: 1
+
+Devops: 1
+
+Modeling: 1
+
+Greylisting: 1
+
+Pyladies: 1
+
+Effect: 1
+
+S10E4: 1
+
+Kylo: 3
+
+Reis: 1
+
+Kimberly: 1
+
+Republican: 3
+
+BYD: 1
+
+QBasic: 4
+
+S27E2: 1
+
+Heuer: 2
+
+Veronica: 1
+
+Europes: 1
+
+Kathryn: 2
+
+Intrepid: 1
+
+Working: 3
+
+Angel: 3
+
+Argument: 1
+
+Coder: 1
+
+Collab: 1
+
+Etsy: 8
+
+ThoughtWorks: 1
+
+HackerYou: 1
+
+49: 1
+
+S22E7: 1
+
+Path: 3
+
+Emirati: 1
+
+CGI: 1
+
+Julie: 3
+
+JS: 25
+
+MathPath: 1
+
+Superhero: 1
+
+FinTech: 1
+
+ECMAScript: 1
+
+Match: 1
+
+RISE: 1
+
+Dick: 1
+
+Clorox: 1
+
+Fortune: 1
+
+Care: 1
+
+VS: 2
+
+Brianna: 3
+
+Deciding: 1
+
+Electric: 3
+
+Pushback: 1
+
+Former: 2
+
+Shona: 4
+
+BC: 1
+
+Theory: 1
+
+Forem: 6
+
+Gaetano: 1
+
+Stretch: 1
+
+16: 3
+
+McKellar: 1
+
+Communications: 2
+
+508: 1
+
+Administrations: 1
+
+Great: 3
+
+Team: 5
+
+Patreon: 6
+
+Suzan: 2
+
+Association: 3
+
+Velocity: 1
+
+England: 1
+
+Squarespace: 5
+
+Nike: 1
+
+Larson: 7
+
+Price: 1
+
+Text: 1
+
+Hanselman: 10
+
+Experiences: 1
+
+IIe: 2
+
+GraphQL: 6
+
+8-week: 1
+
+Muscle: 1
+
+Meta: 6
+
+Masters: 1
+
+Irish: 1
+
+Cypress: 2
+
+ABCs: 1
+
+Wicked: 1
+
+Binary: 1
+
+SysAdvent: 1
+
+Inflection: 1
+
+Edge: 1
+
+Client-side: 1
+
+Blasios: 1
+
+115: 1
+
+Hall: 2
+
+Unexpected: 1
+
+Strunk: 1
+
+Greatest: 1
+
+McKay: 1
+
+Therapy: 3
+
+Newbies: 3
+
+Lab: 8
+
+133: 1
+
+S24E5: 1
+
+Camp: 8
+
+Hammersmith: 1
+
+WTF: 1
+
+Nightly: 1
+
+Chai: 1
+
+Costollo: 1
+
+Fullstack: 1
+
+OpenSource: 1
+
+Minimax: 1
+
+Bike: 2
+
+Top: 5
+
+Ten: 4
+
+Apprenticeship: 3
+
+Cleaners: 1
+
+Diversity: 10
+
+Magic: 1
+
+Practical: 4
+
+Multi: 1
+
+NLTK: 1
+
+Facebooks: 1
+
+Job: 6
+
+December: 3
+
+Jarvis: 2
+
+Ferris: 1
+
+Jobr: 1
+
+Articles: 1
+
+Chinese: 3
+
+Wilkins: 2
+
+Thorsten: 2
+
+Johnny-Five: 1
+
+S26E3: 1
+
+Cybersecurity: 2
+
+Joanna: 2
+
+Linked: 2
+
+Tess: 2
+
+Stuxnet: 1
+
+Living: 2
+
+Architect: 1
+
+34: 1
+
+S19E7: 1
+
+Face: 2
+
+Replacing: 1
+
+Proano: 2
+
+Skylight: 3
+
+Owen: 6
+
+Task: 1
+
+Anderle: 1
+
+Typescript: 2
+
+USC: 1
+
+S23E6: 1
+
+HTML4: 1
+
+Champion: 1
+
+Grids: 1
+
+Orchestration: 1
+
+Manager: 11
+
+ASCII: 1
+
+Philadelphia: 3
+
+Huggins: 1
+
+Clark: 2
+
+Human: 3
+
+2014: 2
+
+LEGO: 1
+
+Eddie: 5
+
+Said: 1
+
+Red: 2
+
+Selenas: 1
+
+70: 1
+
+Trip: 1
+
+Games: 5
+
+Pacific: 1
+
+McDougall: 2
+
+S25E5: 1
+
+Shapes: 1
+
+ScriptEd: 1
+
+CTO: 14
+
+Archive: 2
+
+Dark: 2
+
+Proton: 2
+
+Analytics: 1
+
+Goes: 1
+
+Dividing: 1
+
+Hinton: 2
+
+WebRender: 1
+
+Hero: 1
+
+CRUD: 2
+
+Schiffer: 3
+
+Call: 3
+
+Consulting: 4
+
+Seth: 1
+
+Tlaamin: 1
+
+Pathrise: 2
+
+101: 2
+
+Slides: 1
+
+2015: 1
+
+Phippen: 2
+
+Hutter: 3
+
+$170: 1
+
+Miles: 1
+
+OpenAI: 3
+
+Actualize: 2
+
+Squishy: 1
+
+Trump: 17
+
+Projects: 2
+
+S19E8: 1
+
+71: 1
+
+Josh: 4
+
+Statically: 1
+
+Experience: 3
+
+S4E2: 1
+
+CAD: 1
+
+Typed: 2
+
+Birds: 1
+
+60-year-old: 1
+
+Vishnia: 2
+
+Trends: 1
+
+Cal: 1
+
+LivingSocial: 1
+
+Museum: 2
+
+Instructure: 1
+
+Meetup: 3
+
+Horvath: 3
+
+Chef: 2
+
+Qin: 2
+
+3ds: 1
+
+DB: 2
+
+Lorraine: 3
+
+Personality: 1
+
+IOT: 1
+
+Coders: 14
+
+Effects: 1
+
+Webflow: 3
+
+Culture: 6
+
+Emily: 5
+
+Boeing: 1
+
+S12E3: 1
+
+Samaschool: 1
+
+International: 2
+
+Stage: 2
+
+Learning: 26
+
+University: 13
+
+GirlCon: 1
+
+Flexbox: 3
+
+Golf: 1
+
+Responder: 1
+
+Hidden: 2
+
+Read: 1
+
+Heuristic: 2
+
+Destructive: 1
+
+Nguyen: 4
+
+Stand-up: 1
+
+Hate: 1
+
+Samsung: 1
+
+Documentation: 3
+
+Acorns: 1
+
+Raquel: 2
+
+Dryden: 4
+
+17: 1
+
+MOOC: 1
+
+Need: 2
+
+Finds: 2
+
+NodeBots: 2
+
+Policy: 3
+
+Particle: 1
+
+IDEOs: 1
+
+WCAG: 3
+
+Test: 13
+
+Carson: 3
+
+116: 1
+
+CAP: 1
+
+Zork: 2
+
+Going: 2
+
+Lozandier: 2
+
+Geocities: 1
+
+Pevo: 2
+
+Session: 1
+
+Mozilla-Knight: 1
+
+Andrews: 2
+
+Diaperbase: 1
+
+S10E5: 1
+
+Matthew: 1
+
+Burlington: 1
+
+Labs: 12
+
+NQA: 1
+
+Linkedin: 2
+
+Confidence: 2
+
+Exclusive: 1
+
+Means: 4
+
+S26E4: 1
+
+CI: 6
+
+20: 9
+
+Avenger: 1
+
+Maslows: 1
+
+Bay: 1
+
+Codes: 2
+
+Circuits: 1
+
+Calendly: 1
+
+Relatable: 1
+
+Snippets: 1
+
+Factory: 1
+
+Design: 27
+
+25%: 2
+
+Sudie: 2
+
+Carr: 3
+
+Codementor: 2
+
+Bergeron-Woodley: 1
+
+Rau: 2
+
+MVC: 2
+
+Khan: 8
+
+Marley: 3
+
+DAO: 2
+
+Bunny: 1
+
+S2E4: 1
+
+Guilty: 2
+
+Finance: 2
+
+Accessible: 2
+
+Star: 1
+
+Pete: 3
+
+Betaworks: 1
+
+Unlisted: 1
+
+API: 18
+
+S5E1: 1
+
+SET: 1
+
+Matters: 1
+
+S1E5: 1
+
+VHDL: 1
+
+Bruno: 1
+
+Rehab: 2
+
+2048: 1
+
+86: 1
+
+Typeform: 1
+
+Anand: 2
+
+StackOverflow: 1
+
+Skadden: 1
+
+Batch: 1
+
+Turbo: 2
+
+Funderburk: 1
+
+Memo: 1
+
+Robot: 2
+
+Winnie: 1
+
+Bow: 1
+
+Motion: 4
+
+Long-time: 1
+
+S3E3: 1
+
+One: 14
+
+TV: 2
+
+Teams: 1
+
+Explained: 2
+
+Raytheon: 2
+
+National: 5
+
+Hackintosh: 1
+
+Collection: 1
+
+Katie: 2
+
+Speak: 4
+
+Adrienne: 3
+
+68: 1
+
+Solr: 1
+
+Survey: 6
+
+STK: 1
+
+Startups: 4
+
+Skype: 1
+
+TestFlight: 1
+
+"Cutting: 1
+
+RedBird: 2
+
+Mocha: 1
+
+Pennsylvania: 1
+
+NSAF: 1
+
+Conways: 2
+
+Dots: 1
+
+Divorce: 1
+
+Air: 1
+
+Feature: 4
+
+Joshua: 1
+
+Negotiations: 1
+
+OSCON: 5
+
+Javaranch: 1
+
+134: 1
+
+Solutions: 2
+
+Tidal: 1
+
+Metz: 5
+
+Programmer: 12
+
+S14E1: 1
+
+S22E8: 1
+
+Checkout: 1
+
+Edition: 2
+
+Couple": 1
+
+Podcasting: 1
+
+Producer: 1
+
+Columbia: 3
+
+Manual: 3
+
+Us: 2
+
+Fog: 3
+
+RailsBridge: 3
+
+Influences: 1
+
+Postlight: 3
+
+Ashley: 4
+
+Administration: 5
+
+Makerspace: 1
+
+Funds: 1
+
+Avant: 1
+
+Pastors: 1
+
+Fail: 2
+
+Apache: 6
+
+Moving: 1
+
+Headspace: 1
+
+AlterConf: 4
+
+Netflix: 2
+
+Pipeline: 4
+
+S13E2: 1
+
+Hasura: 1
+
+Luminifera: 1
+
+Unknown: 1
+
+Luton: 2
+
+CTFtime: 1
+
+Acres: 1
+
+Selena: 1
+
+Actors: 1
+
+Porter: 1
+
+Grasshopper: 1
+
+XR: 1
+
+Issues: 1
+
+Training: 1
+
+Selenium: 5
+
+Coping: 1
+
+Simon: 2
+
+Associate: 1
+
+Kleiner: 1
+
+Bono: 1
+
+Linda: 3
+
+10%: 3
+
+Jerry: 1
+
+FoxDot: 1
+
+Mobile: 3
+
+Jobs: 7
+
+Lunch: 4
+
+NetBeans: 1
+
+Bootstrap: 4
+
+Elon: 6
+
+Chicago: 4
+
+DOM: 4
+
+Speech: 2
+
+Dicks: 1
+
+Shazam: 1
+
+Although: 1
+
+Whisper: 1
+
+Datadog: 1
+
+Stickers: 1
+
+IO: 1
+
+Thoughtbot: 1
+
+Sanchez: 3
+
+Victory: 1
+
+Frankie: 6
+
+Plenty: 1
+
+Horror: 1
+
+35: 1
+
+Basic: 18
+
+UC: 1
+
+Principal: 4
+
+Dr: 1
+
+MongoDB: 2
+
+Australian: 1
+
+Ceramic: 1
+
+Guiness: 1
+
+Hippocratic: 2
+
+Civic: 1
+
+MentorCruise: 1
+
+Wit: 1
+
+S23E7: 1
+
+Puetz: 4
+
+Resig: 2
+
+Imitation: 1
+
+Domestic: 3
+
+Replit: 1
+
+Zakharenko: 2
+
+Won: 2
+
+Jarviss: 1
+
+Firm: 2
+
+Kit: 1
+
+Ferriss: 1
+
+Science": 1
+
+Latency: 1
+
+Java: 36
+
+Push: 1
+
+Leslie: 2
+
+Man: 1
+
+Coding: 32
+
+S24E6: 1
+
+Edges: 1
+
+Jesslyn: 2
+
+Bitcoin: 6
+
+Last: 3
+
+Codeless: 1
+
+Sinatra: 2
+
+AR/VR: 2
+
+DevTools: 1
+
+Vive: 2
+
+Ali: 5
+
+Co-operative: 1
+
+&amp: 383
+
+Models: 2
+
+Jesse: 3
+
+S11E4: 1
+
+Owens: 3
+
+Tolver: 2
+
+Callysto-Salish-Baskets: 1
+
+DeepMind: 2
+
+Dinner: 2
+
+596: 1
+
+Headlight: 1
+
+Together: 3
+
+Coursera: 7
+
+Sass: 3
+
+Sheridan: 2
+
+Seinfeld: 1
+
+Lite: 1
+
+Blinking: 1
+
+Johnny: 5
+
+VIVE: 1
+
+53: 1
+
+S18E9: 1
+
+Allies: 1
+
+Announcing: 1
+
+FIzzBuzz: 1
+
+Ignore: 1
+
+Women: 15
+
+Mind: 2
+
+Lone: 1
+
+Wounded: 1
+
+S27E3: 1
+
+Velez: 2
+
+Uber: 2
+
+Montes: 2
+
+Quest: 1
+
+Microservices: 1
+
+GameMaker: 1
+
+Frontend: 9
+
+CodeMontage: 1
+
+Example: 1
+
+Dynasties: 1
+
+Claude: 1
+
+VoiceOver: 2
+
+Microsoft: 28
+
+Webster: 2
+
+Table: 2
+
+Faces: 3
+
+Difficult: 1
+
+Unlocking: 1
+
+Muse: 1
+
+Glassdoor: 4
+
+Capterra: 1
+
+Screenhero: 1
+
+Apps: 9
+
+Kasireddy: 2
+
+Companys: 1
+
+True: 1
+
+Software: 39
+
+PyTorch: 1
+
+Programs: 2
+
+Product: 10
+
+Vuejs: 8
+
+SuperCollider: 1
+
+Durham: 2
+
+Shawn: 4
+
+Physical: 1
+
+Verona: 1
+
+Investors: 1
+
+Pursuing: 1
+
+Series: 3
+
+Robotics: 1
+
+Stedelijk: 1
+
+Germany: 1
+
+WannaCry: 1
+
+Sourcegraph: 1
+
+"Teach: 1
+
+Chipps: 4
+
+Hat: 3
+
+Automation: 2
+
+Learns: 1
+
+MacOS: 1
+
+Calm: 1
+
+S2E5: 1
+
+Certified: 2
+
+Kathy: 1
+
+Involved: 1
+
+Universal: 1
+
+35%: 1
+
+Exist: 1
+
+Preact: 4
+
+Molly: 3
+
+Nikhil: 1
+
+Lottie: 1
+
+Grammar: 1
+
+Oauth: 2
+
+Kanna: 5
+
+Seeks: 1
+
+Unwrap: 1
+
+Nestbitt: 1
+
+ICU: 1
+
+Eggheadio: 2
+
+Coraline: 7
+
+Mesos: 1
+
+Relationships: 1
+
+TechCrunch: 5
+
+Cassatt: 1
+
+Elixir: 2
+
+Crow: 2
+
+100Devs: 3
+
+Girls: 14
+
+Drop: 1
+
+Recommends: 2
+
+Box: 5
+
+Mac: 2
+
+18: 2
+
+C++: 22
+
+Continuous: 2
+
+Lambda: 2
+
+Ugly: 3
+
+Dynamically: 1
+
+Wired: 2
+
+Laporte: 2
+
+2016: 3
+
+54: 1
+
+Jaws: 1
+
+Soup: 1
+
+Lit: 1
+
+S27E4: 1
+
+Xanga: 1
+
+Rick: 5
+
+Private: 1
+
+S1E6: 1
+
+Siegel: 2
+
+Ludum: 1
+
+Street: 4
+
+Relations: 2
+
+HTML: 43
+
+MLOps: 1
+
+Infura: 1
+
+Codelands: 1
+
+Callysto: 2
+
+Chelsea: 3
+
+Jeffrey: 3
+
+Penalties: 1
+
+Modern: 3
+
+Cases: 1
+
+S5E2: 1
+
+Ontarians: 1
+
+117: 1
+
+Necessary: 1
+
+69: 1
+
+Karungi: 2
+
+Ready: 2
+
+Burning: 2
+
+China: 4
+
+SoLo: 1
+
+CoffeeScript: 2
+
+Designer: 1
+
+IMAX: 2
+
+36: 1
+
+Ex-McKinsey: 1
+
+Ubuntu: 1
+
+Group: 6
+
+Diana: 1
+
+Management: 4
+
+Strong: 1
+
+Orsinis: 1
+
+Academys: 1
+
+Protect: 1
+
+Evidence: 1
+
+Airport: 1
+
+Monk: 1
+
+Devils: 1
+
+Textio: 1
+
+Page: 1
+
+W3Schools: 1
+
+Seán: 2
+
+Spittel: 4
+
+Language-agnostic: 1
+
+Medal: 1
+
+Struve: 2
+
+Relic: 4
+
+Mills: 1
+
+Drivers: 1
+
+Solidity: 2
+
+Concepts: 1
+
+Disu: 2
+
+Sergei: 3
+
+S6E1: 1
+
+Run: 1
+
+WWDC: 2
+
+21: 14
+
+DevDiscuss: 3
+
+S13E3: 1
+
+S15E1: 1
+
+Karel: 1
+
+Flashboys: 1
+
+Makerpad: 1
+
+College: 3
+
+Look: 2
+
+Beyond: 4
+
+Dennis: 2
+
+Processing: 8
+
+Steve: 2
+
+Rights: 1
+
+Sia: 3
+
+Parallax: 1
+
+Everything: 1
+
+Zeldman: 1
+
+PC: 2
+
+Firebase: 5
+
+S10E6: 1
+
+Greer: 2
+
+InDesign: 1
+
+Exchange: 1
+
+87: 1
+
+Shamrell-Harrington: 3
+
+Schneier: 1
+
+Ideation: 1
+
+Ohio: 1
+
+Scripting: 1
+
+Musks: 2
+
+Russia: 3
+
+Bytes: 2
+
+Whats: 12
+
+Draws: 1
+
+S26E5: 1
+
+CodeNewbie: 440
+
+Marcus: 3
+
+Bonus: 1
+
+Bernie: 2
+
+5-4-3-2-1: 1
+
+102: 1
+
+Document: 2
+
+Sphero: 1
+
+Revision: 1
+
+S12E4: 1
+
+LED: 2
+
+Multi-factor: 1
+
+British: 3
+
+Brigades: 1
+
+Effective: 3
+
+Tiffani: 2
+
+S11E5: 1
+
+Edabit: 1
+
+Accident: 2
+
+Writer: 4
+
+Benefit: 1
+
+Swift: 16
+
+React: 61
+
+S24E7: 1
+
+People: 6
+
+REDIS: 1
+
+Waldron: 1
+
+Talented: 1
+
+Dress: 1
+
+Explore: 1
+
+Expansion: 1
+
+Tinguely: 1
+
+Bradbarry: 1
+
+Stefi: 3
+
+Tran: 2
+
+Scrutiny: 1
+
+Codeacademy: 2
+
+Ophers: 1
+
+See: 4
+
+Assistive: 1
+
+Scott: 17
+
+Nomad: 1
+
+Jen: 6
+
+Janessa: 3
+
+Centre: 1
+
+Server: 4
+
+OxyContin: 1
+
+Founder: 10
+
+GitHub: 53
+
+Finale: 1
+
+Dozens: 1
+
+Wish: 2
+
+Force: 1
+
+Adrian: 1
+
+Marty: 2
+
+Jess: 2
+
+Ransomware: 1
+
+Apollo: 1
+
+Justintv: 1
+
+End: 5
+
+Dreamweaver: 4
+
+MeetSpace: 1
+
+Kronda: 1
+
+Reilly: 2
+
+Tennis: 1
+
+Markdown: 1
+
+Success: 1
+
+Offline: 1
+
+Dragon: 1
+
+Demand: 1
+
+Worst: 1
+
+Wale: 1
+
+S25E6: 1
+
+S22E9: 1
+
+"Quitting: 1
+
+72: 1
+
+Richardson: 2
+
+R-Ladies: 1
+
+AI-Powered: 1
+
+Advocate: 7
+
+Educator: 1
+
+Third: 1
+
+S3E4: 1
+
+Radio: 1
+
+WordCamp: 1
+
+Also: 2
+
+Newkirk: 3
+
+Onward: 1
+
+Cars: 2
+
+Fades: 1
+
+John: 11
+
+S14E2: 1
+
+Presario: 1
+
+ASPNET: 4
+
+Autism: 2
+
+Fletcher: 2
+
+Techqueria: 1
+
+BlackBerry: 1
+
+S4E3: 1
+
+Pluralsight/Code: 1
+
+Glauser: 2
+
+MVP: 2
+
+Indie: 7
+
+Mail: 5
+
+DePrey: 1
+
+Blavity: 1
+
+Kyle: 9
+
+Tighten: 1
+
+PayPal: 2
+
+Docs: 2
+
+Dream: 1
+
+Thermal: 1
+
+"Informing: 1
+
+Linchpin: 1
+
+Bill: 12
+
+Africans: 2
+
+AngelList: 2
+
+S23E8: 1
+
+Reviews: 2
+
+Support: 1
+
+Site: 4
+
+120: 1
+
+Kohls: 2
+
+Vanilla: 12
+
+Creative: 4
+
+Hacktoberfest: 1
+
+ML: 3
+
+135: 1
+
+Mosquito: 1
+
+Dashwood: 2
+
+Guy: 1
+
+Engineer: 36
+
+Sarah: 9
+
+Laziness: 1
+
+Parker: 4
+
+Many: 2
+
+Core: 1
+
+Jonas: 2
+
+Saying: 1
+
+Techstars: 2
+
+DNI: 1
+
+Beau: 5
+
+Bond: 3
+
+Posner: 1
+
+Reader: 1
+
+Source: 18
+
+ADHD: 4
+
+Jason: 11
+
+Naked: 1
+
+Quantum: 1
+
+GIthub: 1
+
+90: 2
+
+Brent: 2
+
+Belize: 1
+
+Algorithm: 1
+
+Hudson: 1
+
+Geeks: 2
+
+Everyone: 2
+
+Guides: 1
+
+Track: 4
+
+Offers: 1
+
+Brelsford: 3
+
+Hays: 1
+
+Database: 2
+
+Laura: 13
+
+Christina: 7
+
+Black: 20
+
+Crooked: 1
+
+Infrastructure: 3
+
+Recurse: 3
+
+Shevlin: 2
+
+Bootcamp: 7
+
+Justice: 7
+
+Theres: 1
+
+Azure: 5
+
+Compaq: 1
+
+Grown: 1
+
+Foundation: 12
+
+Shabazz: 2
+
+TLS: 1
+
+Martin: 2
+
+Author: 1
+
+Petite: 1
+
+Automatic: 1
+
+Callysto-Fish-Traps: 1
+
+Dialogues: 1
+
+Eric: 4
+
+Mom: 2
+
+Rio: 3
+
+Dump: 1
+
+Hats: 1
+
+Warnshuis: 2
+
+2017: 4
+
+Anil: 5
+
+Slattery: 2
+
+Twilio: 4
+
+Driven: 4
+
+Nashlie: 2
+
+Walmart: 1
+
+Alice: 3
+
+Junnarkar: 2
+
+Canvas: 1
+
+#100devs: 1
+
+DevNews: 7
+
+Vietnam: 1
+
+Nishimura: 2
+
+S1E7: 1
+
+Kitchen: 2
+
+Storytelling: 2
+
+Carnes: 2
+
+Southern: 2
+
+$400: 1
+
+Glad: 1
+
+RubyMotion: 2
+
+Surrounding: 1
+
+Map: 4
+
+Safia: 2
+
+Majora: 2
+
+AI-Native: 1
+
+Mission: 1
+
+Consequences: 1
+
+Passed: 2
+
+Sims: 1
+
+Resident: 1
+
+Algorithms: 1
+
+Printed: 1
+
+Susy: 1
+
+Amp: 3
+
+Everywhere: 2
+
+Networking: 1
+
+Peggy: 2
+
+Figma: 4
+
+91: 1
+
+Reshma: 2
+
+Aubrey: 3
+
+Wanelo: 1
+
+D3js: 2
+
+Fashion: 1
+
+Arit: 3
+
+S5E3: 1
+
+Skunkworks: 1
+
+37: 1
+
+Thinking: 1
+
+Charlotte: 1
+
+Terminal: 1
+
+Unveils: 1
+
+Tobin: 2
+
+Despite: 1
+
+Rohrer: 2
+
+Chinas: 1
+
+Meetings: 1
+
+New: 29
+
+Washington: 6
+
+Secret: 1
+
+Hotel: 1
+
+Director: 9
+
+Cracking: 2
+
+CPU: 1
+
+Thomas: 21
+
+Joe: 4
+
+Big: 10
+
+Lacework: 2
+
+Society: 6
+
+Telegraph: 1
+
+S27E5: 1
+
+55: 2
+
+Ferdinandi: 4
+
+Parkio: 1
+
+Hamilton: 3
+
+Sites: 1
+
+NeoPets: 1
+
+Maker: 1
+
+Scotland: 1
+
+Prisma: 1
+
+Stablecoin: 1
+
+2020: 4
+
+Objects: 1
+
+Magazine: 7
+
+Partner: 367
+
+MINASWAN: 1
+
+EU: 4
+
+A/B: 5
+
+Title: 1
+
+Natalie: 5
+
+Speaking: 6
+
+3-2-5: 1
+
+Authentication: 1
+
+HackHub: 1
+
+Blacks: 1
+
+Animation: 6
+
+Fereshteh: 2
+
+OpenLayers: 1
+
+Dreams: 1
+
+GitHubs: 2
+
+Emberjs: 2
+
+Stress: 1
+
+Gpt-3-Powered: 1
+
+Goals: 1
+
+Promises: 1
+
+Era: 1
+
+Barronville: 1
+
+TechRally: 1
+
+Bootcamps: 2
+
+Confessions: 1
+
+Web: 34
+
+MacWilliam: 2
+
+Discord: 1
+
+Stream: 1
+
+Organizations: 1
+
+Stack: 14
+
+DAIC-WOZ: 1
+
+Gutierrez-Funderburk: 1
+
+LeDû: 2
+
+Mechanic: 1
+
+Information: 3
+
+Seáns: 1
+
+15-year-old: 1
+
+Quincys: 2
+
+88: 1
+
+Cox: 2
+
+Complicates: 1
+
+Flickrs: 1
+
+Evil: 1
+
+Crayton: 1
+
+WWDC23: 1
+
+Self: 1
+
+Mastering: 1
+
+Envy: 1
+
+Systems: 8
+
+Frances: 2
+
+Heroes: 1
+
+Platforms: 2
+
+Fact: 2
+
+Tim: 7
+
+Triforce: 1
+
+Ceora: 3
+
+Fireshipio: 1
+
+Theorem: 1
+
+Demystifying: 1
+
+Juice: 1
+
+Tail: 1
+
+Extreme: 1
+
+S12E5: 1
+
+Butler: 2
+
+S10E7: 1
+
+Vision: 1
+
+Retailer: 1
+
+Rescind: 1
+
+Rachels: 9
+
+Clojure: 2
+
+Portal: 1
+
+Davidow: 1
+
+Elizabeth: 2
+
+Nicole: 5
+
+Promocode: 1
+
+Sonic: 4
+
+$10K: 1
+
+Matt: 13
+
+S25E7: 1
+
+S6E2: 1
+
+OpenShift: 1
+
+Gift: 3
+
+Contest: 1
+
+Employment: 1
+
+Dragons: 1
+
+Jewliebots: 2
+
+Technique: 3
+
+Runs: 1
+
+Got: 1
+
+Pump: 1
+
+Pyramid: 1
+
+Cryptography: 1
+
+RSI: 1
+
+Babage: 1
+
+Head: 13
+
+136: 1
+
+Aitken: 1
+
+Beijbom: 2
+
+Long: 1
+
+S15E2: 1
+
+Liu: 2
+
+Lissa: 1
+
+Ageism: 1
+
+Deckelmann: 1
+
+Una: 2
+
+S3E5: 1
+
+First: 18
+
+Fusion: 1
+
+DynamoDB: 1
+
+Keys: 1
+
+Anna: 10
+
+YNA: 5
+
+22: 15
+
+AJAX: 4
+
+Quiet: 2
+
+Step: 1
+
+Reality: 7
+
+Sapient: 2
+
+Creek: 3
+
+Self-Taught: 1
+
+TRS-80: 1
+
+Pivoting: 2
+
+Version: 3
+
+Riddle: 1
+
+Spending: 1
+
+SSH: 1
+
+Moore: 2
+
+Gulotta: 1
+
+"Punch: 1
+
+War: 1
+
+Preview: 1
+
+Perkins: 1
+
+Description: 1
+
+S14E3: 1
+
+Muck: 1
+
+Aron: 1
+
+Chromatic: 2
+
+Class: 1
+
+Wordoid: 1
+
+Juias: 1
+
+Thunder: 1
+
+Blink: 3
+
+Websites: 1
+
+Emissions: 1
+
+Pariss: 5
+
+Bug: 1
+
+Philly: 2
+
+Nagagga: 1
+
+Vertex: 1
+
+Operations: 1
+
+Enlightenment: 1
+
+Ruben: 2
+
+OCD: 2
+
+VDOM: 1
+
+Advent: 1
+
+Anxiety: 1
+
+Newgrounds: 1
+
+Strange: 1
+
+Jurassic: 1
+
+Puppet: 1
+
+GPT-3-powered: 1
+
+Still: 1
+
+Naggaga: 1
+
+40: 2
+
+Wolfram: 1
+
+Egwuenu: 2
+
+Dabit: 2
+
+Mayor: 1
+
+LEARN: 4
+
+Autodesk: 1
+
+Charles: 3
+
+Money: 7
+
+2002: 1
+
+Powerful: 1
+
+Copilot: 1
+
+118: 1
+
+Anaesthesia: 1
+
+S7E1: 1
+
+19: 1
+
+Meteor: 2
+
+IEEE: 1
+
+Suz: 3
+
+Hayley: 2
+
+1999: 1
+
+Joel: 4
+
+Embracing: 1
+
+Caitlyn: 3
+
+Forough: 1
+
+Coincidence: 1
+
+CodePen: 7
+
+Peru: 1
+
+Suddenly: 1
+
+Trade: 2
+
+James: 2
+
+PuppetConf: 1
+
+Ehmke: 4
+
+Merge: 1
+
+Sephus: 2
+
+121: 1
+
+OOP: 1
+
+S2E6: 1
+
+Byzantine: 1
+
+Play: 2
+
+Mohr: 1
+
+Moms: 3
+
+S16E1: 1
+
+Lilo: 1
+
+S24E8: 1
+
+Amana: 2
+
+Changelog: 3
+
+Kajabi: 2
+
+"program": 1
+
+Chaser: 1
+
+S11E6: 1
+
+103: 1
+
+Bourke: 2
+
+Owners: 1
+
+27%: 1
+
+Rudder: 2
+
+PHP: 18
+
+Deep: 2
+
+Trello: 2
+
+Standing: 1
+
+Codecademy: 15
+
+Devon: 2
+
+Gun: 1
+
+73: 1
+
+GLAD: 1
+
+S13E4: 1
+
+Sheets: 5
+
+Child: 1
+
+ImageOptim: 1
+
+VPN: 2
+
+Protocol: 1
+
+S26E6: 1
+
+Pages: 1
+
+Day: 7
+
+Blockchain: 1
+
+Happy: 2
+
+LEDs: 1
+
+Delivery: 1
+
+Pascal: 5
+
+Screen: 4
+
+Obstruction: 1
+
+Cybera: 1
+
+Lustig: 2
+
+Bria: 3
+
+Chatbots: 1
+
+Drupal: 1
+
+Spatial: 1
+
+Certificates: 1
+
+Redux: 3
+
+Glamours: 1
+
+Beaus: 2
+
+Check: 1
+
+Rust: 8
+
+"As: 1
+
+Smash: 1
+
+Dara: 2
+
+Temp: 1
+
+Cliff: 3
+
+Animista: 1
+
+Britton: 2
+
+Sullivan: 2
+
+Eland: 2
+
+Quote: 1
+
+Writing: 7
+
+Rogers: 2
+
+DeVry: 1
+
+Mathematical: 1
+
+Beer: 1
+
+S4E4: 1
+
+Krishnan: 2
+
+HoloLens: 3
+
+Rocio: 2
+
+Tune: 2
+
+Requests: 3
+
+WebPack: 1
+
+Blanche: 2
+
+Lululemon: 2
+
+Newsletter: 4
+
+Tannady: 1
+
+Tanya: 2
+
+Pose: 1
+
+Turing: 5
+
+Accounting: 1
+
+Dan: 14
+
+41: 1
+
+Prescriptions": 1
+
+S2E7: 1
+
+Jo: 2
+
+Helping: 1
+
+Trumps: 12
+
+Layer: 1
+
+Bookshelf: 1
+
+Stands: 2
+
+Along: 1
+
+ConceptNet: 1
+
+23: 4
+
+Develop: 14
+
+Internet/Broadband: 1
+
+Chief: 5
+
+Sauce: 1
+
+Hacking: 2
+
+Yale: 1
+
+NosillaCast: 2
+
+Greece: 1
+
+Reflecting: 1
+
+Entrepreneurship: 1
+
+Face": 1
+
+AB: 1
+
+Ludlum: 1
+
+Cloudgov: 1
+
+Pomodoro: 3
+
+Thurston: 4
+
+Madison: 5
+
+Vachhar: 2
+
+Hierarchy: 1
+
+Ales: 4
+
+Bolt: 1
+
+COBRA: 1
+
+Gina: 6
+
+Kevin: 6
+
+Tilt: 1
+
+Cyberattack: 1
+
+Resigs: 2
+
+Dyslexia: 1
+
+Answers: 3
+
+Castillo: 3
+
+Roberts: 1
+
+Corner: 3
+
+Work: 11
+
+Less: 2
+
+Story: 4
+
+Repetitive: 1
+
+Natural: 2
+
+Squirrel: 1
+
+Unmasking: 1
+
+Svec: 1
+
+Political: 1
+
+IRB: 1
+
+Discourse: 4
+
+Crypto: 2
+
+CEO: 17
+
+Binky: 1
+
+DOD: 1
+
+FTC: 1
+
+Mariana: 2
+
+Liebert: 4
+
+Pastor: 1
+
+Distance: 1
+
+Boss: 1
+
+Innovation: 5
+
+Code": 1
+
+CODEWEEK: 1
+
+Kelsey: 4
+
+Hanson: 3
+
+OpenAIs: 1
+
+Central: 7
+
+S1E8: 1
+
+Inclusivity: 1
+
+Margie: 1
+
+Offensive: 1
+
+Basecs: 2
+
+Capybara: 2
+
+Kids: 3
+
+S26E7: 1
+
+Nicoletti: 4
+
+S11E7: 1
+
+718-312-8335: 1
+
+Expressjs: 1
+
+Pack: 3
+
+VW: 1
+
+Sponsors": 1
+
+104: 1
+
+Goose: 1
+
+Douglas: 3
+
+Front: 3
+
+Mistakes: 2
+
+Begun: 1
+
+Buys: 2
+
+S17E1: 1
+
+2FA: 1
+
+CodeTriage: 1
+
+Eko: 1
+
+Doodle: 1
+
+Vesha: 2
+
+Kickstarter: 7
+
+140: 1
+
+Property: 1
+
+Alexs: 5
+
+Non: 1
+
+Meter: 3
+
+Godin: 1
+
+Notepad++: 2
+
+Nob: 1
+
+Mark: 7
+
+Socketio: 1
+
+S15E10: 1
+
+Tipping: 1
+
+Island: 1
+
+Content: 4
+
+S7E2: 1
+
+500: 2
+
+Laws: 2
+
+Dev: 372
+
+Michelle: 7
+
+Deepfake: 1
+
+GSuite: 1
+
+TEDx: 1
+
+Schiffers: 1
+
+ReadWrite: 1
+
+Year: 5
+
+Cycles: 1
+
+Ask: 2
+
+Frameworks: 2
+
+Garden: 1
+
+Fibrosis: 1
+
+Airbrake: 1
+
+Gordon: 1
+
+Miro: 1
+
+Section: 1
+
+Equity: 2
+
+Could: 5
+
+WebRTC: 1
+
+Hazards: 1
+
+56: 1
+
+Shruti: 3
+
+Resort: 1
+
+Container: 2
+
+Influence: 3
+
+COLAB: 1
+
+Pull: 4
+
+S13E5: 1
+
+Psychological: 2
+
+AIM: 1
+
+Buzzfeed: 1
+
+Hexes: 1
+
+MetaMask: 1
+
+Anjuan: 2
+
+S10E8: 1
+
+Turn: 1
+
+Princess: 1
+
+AWK: 1
+
+Siri: 1
+
+ThinkUp: 4
+
+Americas: 4
+
+1871: 1
+
+Montclair: 1
+
+Bronx: 1
+
+G42: 1
+
+Quirks: 1
+
+Wire: 1
+
+Travis: 5
+
+Resources: 1
+
+Watchdog: 1
+
+DevOps: 7
+
+Pilhofer: 1
+
+House-passed: 1
+
+Egghead: 1
+
+Lodash: 2
+
+Transport: 1
+
+S3E6: 1
+
+Debate: 2
+
+2K: 1
+
+Twitchtv/codenewbie: 1
+
+Applied: 1
+
+Notes: 1
+
+Lowe: 2
+
+89: 1
+
+Keynote: 1
+
+Hardaway: 2
+
+Pluralsight: 5
+
+Crashes: 1
+
+S15E3: 1
+
+UDP: 1
+
+Biomedical: 1
+
+Mach: 1
+
+11ty: 1
+
+Oke: 2
+
+Balancing: 1
+
+Hub: 1
+
+Bottles: 1
+
+Bumble: 1
+
+Cloud: 12
+
+Objective: 2
+
+Paired: 1
+
+Medium: 2
+
+Bit: 1
+
+119: 1
+
+Instructor: 1
+
+Kasey: 2
+
+S9E0: 1
+
+RailsConf: 5
+
+Inventor: 1
+
+S27E6: 1
+
+Evans: 6
+
+Ahead: 1
+
+ACS: 1
+
+Greg: 3
+
+Freesoundorg: 1
+
+Legal: 1
+
+NBA: 1
+
+Crunch: 1
+
+Mentorship: 1
+
+Startup: 5
+
+YIKES: 1
+
+Method: 1
+
+2021: 5
+
+Pro: 2
+
+Atom: 1
+
+"take: 1
+
+Serenade: 2
+
+Storm: 1
+
+NCWIT: 1
+
+MUSH: 1
+
+Cooke: 2
+
+92: 1
+
+Neocities: 1
+
+S12E6: 1
+
+Forward: 2
+
+ARKit: 1
+
+Project: 28
+
+FPS: 1
+
+Democracy: 1
+
+Cystic: 1
+
+Developers": 1
+
+Sanderson: 1
+
+Karen: 4
+
+SydCSS: 1
+
+S20E1: 1
+
+Loom: 1
+
+Kara: 3
+
+Topia: 3
+
+Pi: 21
+
+PyLadies: 3
+
+Summit: 1
+
+Echo: 1
+
+Quitting": 1
+
+Cinchapi: 1
+
+Actions: 2
+
+Makerspaces: 1
+
+Recording: 1
+
+Interview: 18
+
+122: 1
+
+Freakonomics: 1
+
+Campos: 1
+
+HackerNews: 1
+
+Hadoop: 1
+
+SquareSpace: 2
+
+Matter: 2
+
+3D: 4
+
+911: 2
+
+Book: 4
+
+Teach: 4
+
+TypeScript: 10
+
+Beginners: 3
+
+Kristina: 3
+
+Mental: 6
+
+Massively: 1
+
+Taelur: 3
+
+"GitHub: 1
+
+Bias: 2
+
+S25E8: 1
+
+Ultimate: 1
+
+Temple: 1
+
+Laravel: 1
+
+Framer: 1
+
+AppleScript: 1
+
+Audio/Visual: 1
+
+Dyn: 1
+
+Cause: 2
+
+Wellness: 1
+
+NYCommons: 1
+
+Stephanie: 5
+
+Whale: 1
+
+Model: 6
+
+TWiG: 2
+
+1960s: 2
+
+Key–value: 1
+
+S5E4: 1
+
+Techs: 1
+
+Liberal: 1
+
+S4E5: 1
+
+Quick: 2
+
+S14E4: 1
+
+Guru: 3
+
+Euler: 5
+
+S6E3: 1
+
+2018: 2
+
+Resilient: 6
+
+"amateur": 1
+
+Things: 3
+
+Google: 26
+
+Agency: 2
+
+Elasticsearch: 2
+
+Internships: 1
+
+Appleton: 1
+
+Internet: 4
+
+Broadcasting: 1
+
+RPG: 2
+
+Margaret: 1
+
+Powell: 4
+
+Ext: 1
+
+Aaron: 2
+
+Sign: 2
+
+100th: 1
+
+Mr: 4
+
+Ears: 1
+
+S8E1: 1
+
+Julien: 2
+
+Jamal: 1
+
+Social: 3
+
+OpenID: 1
+
+Rancher: 1
+
+Waiters: 1
+
+#100DaysofCode: 2
+
+Katel: 2
+
+137: 1
+
+Bad: 1
+
+Walking: 1
+
+Godot: 1
+
+Vart: 1
+
+Hackers: 5
+
+Economic: 2
+
+Devices: 1
+
+Cornell: 1
+
+ReliaQuest: 2
+
+La: 5
+
+Used: 1
+
+Control: 4
+
+38: 1
+
+74: 1
+
+S16E2: 1
+
+Sexism: 1
+
+Target: 1
+
+Done: 1
+
+Faraday: 1
+
+Open: 40
+
+Evanescence: 1
+
+Navigating: 2
+
+Accessibility: 14
+
+Chanelle: 2
+
+Utilities: 2
+
+Bucky: 1
+
+Techdegree: 1
+
+Balancer: 1
+
+Light: 1
+
+GeoCities: 4
+
+Depression: 1
+
+Workplace: 1
+
+Sharp: 1
+
+S5E5: 1
+
+Snap: 1
+
+Memorable: 1
+
+Scholarship: 2
+
+Diner: 1
+
+Action: 1
+
+OpenMM: 1
+
+Ebert: 1
+
+Radiolab: 1
+
+Scribbler: 1
+
+Sanders: 4
+
+Quaglia: 2
+
+Agreement: 1
+
+Baugues: 2
+
+Graph: 2
+
+Peer: 1
+
+DigitalOcean: 2
+
+US: 21
+
+Googles: 1
+
+Meritocracy: 1
+
+Node: 10
+
+SRE: 2
+
+RubyConf: 2
+
+Catt: 2
+
+S14E5: 1
+
+Clubhouse: 1
+
+Techtonica: 2
+
+Vlog: 1
+
+Hövding: 1
+
+Network: 5
+
+Lurk: 1
+
+Donahue: 1
+
+Collective: 6
+
+Dangerous: 1
+
+NEWBIE: 2
+
+Femininity: 1
+
+Steganography: 1
+
+Snob: 1
+
+LoRa: 1
+
+Clintons: 1
+
+Frank: 3
+
+Kubmo: 1
+
+Grid: 3
+
+README: 2
+
+GunDB: 1
+
+S4E6: 1
+
+Raspberry: 18
+
+Julias: 1
+
+Electron: 2
+
+GNU: 1
+
+2019: 206
+
+Quickly: 1
+
+Pig: 1
+
+Shake: 1
+
+Industry: 3
+
+M&S: 1
+
+Reactor: 3
+
+Jalan: 1
+
+Workbox: 1
+
+Managing: 1
+
+75: 1
+
+Think: 1
+
+Vim: 3
+
+Cache: 1
+
+Parenthood: 1
+
+Erika: 1
+
+Urban: 1
+
+Viral: 1
+
+Coinbase: 1
+
+Notation: 1
+
+Seashore: 1
+
+Career: 10
+
+AfroFeminism: 2
+
+Doglio: 2
+
+Cartoon: 1
+
+Klabnik: 3
+
+Struggling: 1
+
+Accomplishments: 1
+
+Kathryns: 1
+
+Plans: 1
+
+Conditional: 1
+
+Courtland: 3
+
+Hear: 5
+
+Bey: 2
+
+FIU: 1
+
+Holovaty: 1
+
+Susan: 1
+
+FizzBuzz: 4
+
+Demis: 2
+
+Knowledge: 1
+
+S13E6: 1
+
+24: 5
+
+Checklist: 1
+
+Bryant: 1
+
+Late: 2
+
+Lin-Manuel: 1
+
+Bailie: 2
+
+105: 1
+
+Managers: 1
+
+Laboratoria: 5
+
+50%: 3
+
+Overflow: 11
+
+Jenny: 1
+
+Excellent: 1
+
+Innovate: 2
+
+Villa: 2
+
+SheCodes: 1
+
+Autotagging: 2
+
+S15E4: 1
+
+S26E8: 1
+
+Object-Oriented: 2
+
+Space: 2
+
+Teen: 2
+
+DARPA: 3
+
+Brain: 2
+
+Lisp: 3
+
+Europe: 3
+
+Coalition: 3
+
+ADA: 1
+
+Viking: 1
+
+S17E2: 1
+
+Rhode: 1
+
+Straight: 1
+
+Oracle: 2
+
+Ocean: 1
+
+Kristy: 3
+
+Annyce: 4
+
+AlphaGo: 1
+
+Root: 2
+
+S18E1: 1
+
+Vader: 1
+
+PR: 1
+
+Andy: 4
+
+Bring: 1
+
+Productivity: 1
+
+S12E7: 1
+
+Shopify: 3
+
+Contributing: 1
+
+S6E4: 1
+
+Moth: 1
+
+Instead: 2
+
+Nakamoto: 1
+
+Apple: 21
+
+P5js: 1
+
+Veni: 3
+
+Spelman: 1
+
+Set: 1
+
+Index: 1
+
+Denver: 1
+
+Whipping: 1
+
+April: 15
+
+Wiseman: 1
+
+Past: 1
+
+Jira: 2
+
+Debugging: 1
+
+Chiu-Ki: 2
+
+SQL: 26
+
+Books: 2
+
+Web2: 1
+
+Insels: 1
+
+#RaceTogether: 1
+
+OGarro: 1
+
+Waterfall: 1
+
+TWiT: 2
+
+D&ampD: 1
+
+Someone: 1
+
+ELA: 2
+
+Threat: 3
+
+DSA: 1
+
+Sabbatical: 1
+
+Ervin: 5
+
+Athiest: 1
+
+600: 1
+
+Nodeschool: 1
+
+Michelles: 1
+
+LinkedIn: 24
+
+Mashwork: 1
+
+138: 1
+
+Whites: 1
+
+Jim: 3
+
+Nobuhiro: 1
+
+Naval: 1
+
+BASIC: 12
+
+MySQL: 2
+
+Data: 17
+
+Nippon: 1
+
+Motley: 1
+
+Club: 2
+
+Behavior: 1
+
+Little: 1
+
+Žan: 1
+
+Pair: 3
+
+Spaced: 1
+
+GI: 1
+
+Pioneer: 1
+
+Inc: 3
+
+Myspace: 1
+
+S3E7: 1
+
+Leo: 2
+
+Customer: 1
+
+Ms: 2
+
+Fire: 1
+
+Survivorship: 1
+
+Technically: 3
+
+S16E3: 1
+
+Hired": 1
+
+Vecchione: 1
+
+Seko: 2
+
+Thurstons: 1
+
+Line": 1
+
+Newark: 1
+
+Hurst: 6
+
+NYU: 5
+
+Dungeon: 1
+
+Framework: 4
+
+Intersectionality: 1
+
+Skillcrush: 3
+
+States: 4
+
+DICKS: 1
+
+Warrior: 6
+
+Mike: 5
+
+MPM: 2
+
+IRC: 3
+
+Gallery: 1
+
+39: 1
+
+Lorenz: 1
+
+Tableau: 1
+
+Laurie: 3
+
+ABC: 1
+
+Schemas: 1
+
+UI/UX: 1
+
+Con: 1
+
+57: 1
+
+Pamela: 1
+
+Standards: 2
+
+High: 1
+
+CSS-Tricks: 1
+
+Scanner: 2
+
+Udemy: 13
+
+"How: 1
+
+Allison: 3
+
+Get: 8
+
+Reddit: 1
+
+Tommy: 2
+
+Nava: 1
+
+Maurice: 3
+
+141: 1
+
+Opportunity@Work: 1
+
+Ciara: 2
+
+123: 1
+
+Archie: 1
+
+Brian: 6
+
+Obama: 2
+
+SceneKit: 1
+
+S2E8: 1
+
+Three: 1
+
+Introduction: 5
+
+HoneyDocs: 1
+
+Stores: 1
+
+Grenada: 2
+
+PEARL: 1
+
+YC: 1
+
+Prenup: 1
+
+Covarep: 1
+
+42: 1
+
+Wrongly: 1
+
+Lean: 4
+
+Wasted: 1
+
+OReilly: 6
+
+S27E7: 1
+
+Load: 1
+
+Pollack: 1
+
+Works: 3
+
+93: 1
+
+Tanaka: 3
+
+Kaya: 4
+
+$75000: 1
+
+Happen: 1
+
+BSides: 1
+
+PL/I: 1
+
+Adafruit: 1
+
+Finder: 1
+
+Alexander: 1
+
+SpaceX: 1
+
+Schnettler: 1
+
+Hanselminutes: 2
+
+Isabel: 2
+
+GDG: 2
+
+DataKind: 1
+
+Argued: 1
+
+Sensor: 2
+
+60: 1
+
+Neurodiversity: 1
+
+TI-BASIC: 1
+
+Chan: 4
+
+Signs: 1
+
+Steele: 3
+
+Minerva: 2
+
+Cooler: 1
+
+Game: 11
+
+Since: 4
+
+Cooking: 1
+
+Spotify: 4
+
+UIkit: 1
+
+Bugzilla: 1
+
+IDE: 4
+
+Ever: 1
+
+Ray: 5
+
+Chrome: 2
+
+However: 1
+
+Nginx: 1
+
+Sample: 3
+
+Africa: 6
+
+Pragmatic: 6
+
+Thoughts: 1
+
+Kiley: 1
+
+Mint: 3
+
+Bits: 3
+
+Life-Changing: 2
+
+"father: 2
+
+Lynda: 2
+
+Connect: 1
+
+Potential: 1
+
+Gulp: 1
+
+Breathing: 1
+
+S11E8: 1
+
+Ayori: 2
+
+HackerRank: 2
+
+Fiancé: 1
+
+Nina: 3
+
+Gregs: 1
+
+Straddling: 1
+
+Marks: 1
+
+Harvard: 4
+
+SciShield: 1
+
+Svecs: 1
+
+Pew: 3
+
+Devesa: 2
+
+Dash: 4
+
+20th: 1
+
+Static: 1
+
+S9E1: 1
+
+Broadcaster: 1
+
+Allen: 9
+
+Inspire: 2
+
+S8E2: 1
+
+Squad: 2
+
+A+: 1
+
+Stake: 1
+
+Gregg: 1
+
+Buddy: 1
+
+Wix: 3
+
+Utah: 2
+
+Proxy: 1
+
+Pinterest: 6
+
+NBAs: 1
+
+Scrum: 6
+
+Nashville: 1
+
+Morillo: 3
+
+Away: 1
+
+S21E1: 1
+
+S7E3: 1
+
+S20E2: 1
+
+Shiffman: 5
+
+SkillBridge: 1
+
+Marketing: 1
+
+TikTok: 2
+
+Making: 4
+
+Barbajs: 1
+
+Webby: 2
+
+Try: 1
+
+Chris: 30
+
+Hunt: 8
+
+Impostor: 9
+
+Santo: 2
+
+Lotus: 1
+
+Motherboard: 1
+
+Tiffany: 4
+
+Mother: 4
+
+Elements: 1
+
+GIPHY: 1
+
+[Keynote]: 1
+
+Web3: 7
+
+Risk: 1
+
+Joseph: 4
+
+Sareh: 3
+
+Vun: 2
+
+Graduate: 3
+
+Roneshas: 3
+
+Artist: 1
+
+Ben: 10
+
+S22E1: 1
+
+Lyndacom: 1
+
+Markham: 3
+
+SQLAlchemy: 1
+
+S17E3: 1
+
+Youtube: 1
+
+Nature: 1
+
+Kali: 1
+
+Gamasutra: 1
+
+Americans: 2
+
+AODA: 1
+
+Armstrong: 2
+
+Webber: 2
+
+Elman: 1
+
+Surviving: 1
+
+Gamergate: 1
+
+HIPAA: 1
+
+Airbnbs: 1
+
+Color: 3
+
+Season: 7
+
+Whisperer: 1
+
+Know: 3
+
+Wunderlist: 1
+
+Object–relational: 1
+
+Debug: 1
+
+Tesla: 3
+
+Hypervisor: 1
+
+Makerbot: 1
+
+Treasury: 1
+
+Rack: 1
+
+Downloads: 1
+
+SCAD: 1
+
+S15E5: 1
+
+Speaker: 1
+
+Gray: 1
+
+Immersive: 1
+
+Mary: 5
+
+Recognition: 3
+
+OAuth: 2
+
+Tax: 8
+
+2023: 2
+
+Caffe: 1
+
+322: 1
+
+Intellivision: 1
+
+10: 4
+
+Notebook: 5
+
+Harris: 2
+
+S7E4: 1
+
+139: 1
+
+#365DaysIOSAccessibility: 2
+
+Patterns: 1
+
+IBMs: 1
+
+S21E2: 1
+
+1990: 1
+
+Berhane: 1
+
+1000: 2
+
+Savage: 1
+
+Ep: 144
+
+City: 3
+
+Allende: 2
+
+Freelance: 1
+
+Machine: 13
+
+58: 1
+
+Salarycom: 1
+
+GitHu: 1
+
+Cereals: 1
+
+IntelliJ: 1
+
+Turingio: 1
+
+Hackathon: 6
+
+Library: 3
+
+Smalltalk: 1
+
+S5E6: 1
+
+Goldfuss: 2
+
+Sam: 6
+
+DirectX: 1
+
+Memphis: 3
+
+Injury: 1
+
+Kata: 1
+
+Rapis: 1
+
+McAndrew: 1
+
+Colombias: 1
+
+Hinricks: 1
+
+Wang: 1
+
+Full: 3
+
+Tools: 4
+
+Thinkful: 2
+
+Fellowship: 2
+
+LDAP: 1
+
+Cotton: 2
+
+$20M: 1
+
+Franken: 1
+
+Vaidehis: 2
+
+Academic: 1
+
+NumPy: 2
+
+Supply: 1
+
+Senese: 2
+
+Brothers: 1
+
+"if: 1
+
+Flights: 1
+
+Fox: 3
+
+Angelfire: 1
+
+Buzz: 1
+
+Cryptographic: 1
+
+Whole: 1
+
+Perl: 4
+
+Higher: 1
+
+Jones: 5
+
+Stamp: 2
+
+ZX81: 1
+
+Outsells: 1
+
+AutoCAD: 1
+
+Rose: 2
+
+Taylor: 2
+
+Django: 13
+
+Labarta: 1
+
+Cyberwar: 1
+
+NPM: 4
+
+Briana: 2
+
+Laras: 1
+
+Avalanche: 1
+
+Put: 1
+
+Jeromes: 1
+
+Quality: 1
+
+Eclipse: 2
+
+Factor: 1
+
+Others: 1
+
+Linus: 1
+
+MITs: 1
+
+Lo: 2
+
+Coat: 1
+
+Material: 1
+
+Animations: 3
+
+Changes: 3
+
+Mono: 1
+
+ChatGPT: 2
+
+Forge: 1
+
+Elite: 1
+
+Ghost: 2
+
+S12E8: 1
+
+Pad: 1
+
+Resemble: 1
+
+S16E4: 1
+
+S14E6: 1
+
+Operation: 3
+
+User: 5
+
+Tweaks: 1
+
+Venture: 1
+
+William: 4
+
+Metal: 1
+
+Judiths: 2
+
+TensorFlow: 3
+
+BSD: 1
+
+Hodge: 1
+
+Jeff: 4
+
+142: 1
+
+Functional: 3
+
+Computation: 1
+
+MHacks8: 1
+
+S6E5: 1
+
+Sterlings: 1
+
+European: 3
+
+GroupMe: 1
+
+Hip: 1
+
+Kim: 3
+
+24-Hour: 1
+
+United: 5
+
+Client: 1
+
+Approval: 2
+
+Silicon: 3
+
+Cameron: 2
+
+Script: 1
+
+Talks: 8
+
+Tindie: 2
+
+S19E1: 1
+
+Bootcampers: 3
+
+Denial: 1
+
+Kanban: 1
+
+Use: 2
+
+Organization: 1
+
+LPC: 1
+
+Hillary: 1
+
+61: 1
+
+Lil: 3
+
+S27E8: 1
+
+25: 2
+
+Claims: 1
+
+"Rails: 1
+
+Command: 6
+
+Rubular: 1
+
+Vehicles: 3
+
+Accepted: 1
+
+Nutrify: 2
+
+Professor: 2
+
+Immigrants: 1
+
+S3E8: 1
+
+Ellis: 1
+
+Sheet: 2
+
+Butt: 1
+
+Autotune: 1
+
+Listen: 2
+
+Breakout: 1
+
+Zachs: 1
+
+Journalist: 2
+
+Every: 1
+
+Lyft: 1
+
+BBC: 4
+
+Smith: 10
+
+Acumen: 1
+
+York: 14
+
+Gaming: 5
+
+Rates: 1
+
+COBOL: 15
+
+Frontdoor: 2
+
+76: 1
+
+GUI: 1
+
+Garcia: 3
+
+Kubeshop: 1
+
+Makers: 5
+
+Tickets: 4
+
+Easier: 1
+
+Portable: 1
+
+Kravetz: 1
+
+Shaw: 5
+
+S18E2: 1
+
+Prettier: 1
+
+George: 2
+
+Navigator: 1
+
+Friday: 3
+
+Carto: 1
+
+Dance: 1
+
+Ethereum: 5
+
+API-compatible: 1
+
+Salesforce: 2
+
+Bernhardy: 2
+
+Opemipo: 2
+
+Amid: 1
+
+Relational: 2
+
+Ashe: 6
+
+StrictlyVC: 1
+
+S9E2: 1
+
+Griffin: 1
+
+AIT-Budapest: 1
+
+2005: 1
+
+Land-book: 1
+
+Next: 3
+
+Practice: 1
+
+NYCs: 1
+
+Del: 3
+
+Ball: 5
+
+Nesbitt: 1
+
+Gorden: 1
+
+106: 1
+
+S20E3: 1
+
+OBrien: 2
+
+Dynamic: 1
+
+Qdoba: 1
+
+Full-Time: 2
+
+Evolution: 1
+
+Stories: 1
+
+Write: 5
+
+Genius: 1
+
+Quartz: 2
+
+Thriving: 1
+
+XML: 1
+
+Rubyfmt: 1
+
+ArchiveTeam: 1
+
+Commission: 1
+
+Degrees: 1
+
+S13E7: 1
+
+Engineering: 22
+
+Daniel: 9
+
+Crucible: 1
+
+GoRuCo: 1
+
+Bekah: 2
+
+KDD: 1
+
+S4E7: 1
+
+SOLID: 1
+
+Cribs: 1
+
+Android: 6
+
+Kaggle: 1
+
+Discrimination: 1
+
+Mastery: 1
+
+Footprint: 1
+
+Nation: 1
+
+100000: 1
+
+Extraction: 1
+
+Nodejs: 14
+
+Feelings: 1
+
+Say: 2
+
+Lawyers: 1
+
+S8E3: 1
+
+Computer: 13
+
+UT: 1
+
+Residents: 2
+
+Jessie: 3
+
+Carpal: 1
+
+Basarats: 2
+
+Kaufman: 2
+
+NVIDIA: 2
+
+Jessicas: 1
+
+PIMS: 1
+
+Companies: 2
+
+18F: 1
+
+Impounded: 1
+
+Kenna: 1
+
+DataCamp: 2
+
+94: 1
+
+CNN: 2
+
+Sudoku: 1
+
+Curve: 1
+
+Hoang: 2
+
+Sue: 4
+
+VM: 1
+
+TravisCI: 1
+
+Chatbot: 2
+
+Jonnys: 1
+
+Hours: 6
+
+Channel: 3
+
+Difficulty: 1
+
+Partpic: 3
+
+Vanessa: 11
+
+Art: 11
+
+Erlang: 1
+
+Object: 3
+
+Penetration: 1
+
+Jenney: 2
+
+Sean: 1
+
+GDPR: 2
+
+Hashimi: 2
+
+W3C: 3
+
+Ghetto: 1
+
+Batteries: 1
+
+Memcached: 1
+
+PowerShell: 1
+
+Weiss: 3
+
+Small: 5
+
+Zen: 1
+
+Adobe: 8
+
+Graphical: 3
+
+Bitbucket: 1
+
+Slipped: 1
+
+Gifted: 1
+
+Baltimore: 2
+
+Dominate: 1
+
+Weigel: 3
+
+Progressive: 11
+
+124: 1
+
+Grow: 1
+
+FAANG: 2
+
+Mechanical: 2
+
+Request: 1
+
+Ptah: 2
+
+Intuition": 1
+
+Course: 4
+
+Generator: 2
+
+PEP: 1
+
+Stacey: 4
+
+Sonmezs: 1
+
+HTC: 1
+
+43: 1
+
+Paus: 3
+
+Paola: 2
+
+SVGs: 4
+
+Christine: 3
+
+Fernando: 3
+
+Neurodivergence: 2
+
+Contributor: 3
+
+S12E9: 1
+
+Technology: 15
+
+Danny: 5
+
+IOpipe: 2
+
+SemVer: 1
+
+Dive: 1
+
+Alexis: 2
+
+62: 1
+
+Courseware: 1
+
+Musk: 4
+
+Serverless: 3
+
+Codeland: 434
+
+Corporation: 1
+
+Abilities: 1
+
+Srinivasan: 2
+
+S21E3: 1
+
+FabCafe: 2
+
+Savannah: 1
+
+Chocolate: 1
+
+Chuck: 1
+
+Threatens: 2
+
+S19E2: 1
+
+Mutakwa: 2
+
+Woltx: 1
+
+Macromedia: 1
+
+Herat: 1
+
+Want: 3
+
+Ladies: 1
+
+Flash: 6
+
+Randi: 1
+
+Testing: 7
+
+Movie: 1
+
+Inkscape: 1
+
+125: 1
+
+Musings: 1
+
+Lee: 16
+
+Rappin: 3
+
+Defense: 1
+
+Mindset: 2
+
+Email: 2
+
+Asynchronous: 1
+
+Self-taught: 1
+
+Penelope: 2
+
+Musical: 1
+
+Jony: 1
+
+Pablo: 2
+
+Meredydd: 3
+
+S7E5: 1
+
+Warning: 1
+
+Thompson: 6
+
+Failing: 1
+
+Girl: 15
+
+Sterling: 2
+
+Williams: 6
+
+Sidewalk: 2
+
+RelayCars: 2
+
+Detroits: 2
+
+"Upside: 1
+
+Noel: 6
+
+Crysfel: 3
+
+Ethics: 4
+
+44: 1
+
+BlackRock: 1
+
+Heat: 3
+
+Exploring: 1
+
+UI: 4
+
+Podcast: 22
+
+David: 11
+
+Amazon: 21
+
+Augmented: 3
+
+Believe: 1
+
+Tricks: 5
+
+Titan: 1
+
+Grace: 2
+
+Alejandro: 4
+
+Wireshark: 1
+
+Scientist: 3
+
+MicroConf: 1
+
+Mainframe: 6
+
+Planet: 1
+
+Solana: 1
+
+Sandeep: 2
+
+Guide: 11
+
+Triangle: 2
+
+Lilly: 1
+
+Yelp: 2
+
+Users: 1
+
+Softworks: 1
+
+Tantoco: 2
+
+800: 1
+
+Karp: 2
+
+AtomicJar: 2
+
+Cutting: 1
+
+Python: 55
+
+Katz: 4
+
+Molmol: 2
+
+Contact: 1
+
+Yukihiro: 1
+
+Fortnites: 1
+
+Father: 1
+
+Senior: 14
+
+S16E5: 1
+
+Leon: 3
+
+Frontpage: 1
+
+"Hackathons": 1
+
+Pantsuit: 2
+
+Morgan: 1
+
+59: 1
+
+Freelancing: 1
+
+Robinson: 4
+
+Fast: 1
+
+Language: 7
+
+VRChat: 1
+
+Mitchell: 2
+
+Viggle: 1
+
+Battery-operated: 1
+
+LEAP: 1
+
+Exercism: 1
+
+Wilson: 1
+
+GPU: 1
+
+Grab: 1
+
+Wiethoff: 2
+
+Intro: 8
+
+Nextjs: 1
+
+Dare: 2
+
+Henry: 3
+
+Hitchcock: 2
+
+Proof: 3
+
+LINBIT: 1
+
+Celestia: 2
+
+Servers: 1
+
+A11y: 1
+
+Djangos: 1
+
+Clamps: 1
+
+Ryan: 7
+
+Sinai: 1
+
+Alexandra: 1
+
+Plea: 1
+
+Log: 1
+
+Hardware: 6
+
+107: 1
+
+Komisar: 1
+
+Watson: 3
+
+VMware: 1
+
+Whearry: 2
+
+Executive: 1
+
+Airtable: 3
+
+Betamax: 1
+
+Maybe: 2
+
+VulnHub: 1
+
+Unit: 5
+
+Notebooks: 1
+
+Byte: 1
+
+Campaign: 1
+
+ARM: 1
+
+Starlink: 2
+
+Report: 1
+
+Cafeteria: 1
+
+Poetic: 1
+
+176: 1
+
+Metaverse: 6
+
+110: 1
+
+Tips: 2
+
+Coronel: 1
+
+Intelligently: 1
+
+Moto360: 1
+
+S18E3: 1
+
+S22E2: 1
+
+Constant: 1
+
+Jennings: 2
+
+Katrina: 8
+
+OO: 1
+
+Doha: 1
+
+Generation: 1
+
+Geek: 1
+
+GW: 2
+
+Courses: 3
+
+Bobby: 3
+
+Miranda: 1
+
+S15E6: 1
+
+Australia: 2
+
+Application: 4
+
+Asked: 1
+
+Anvil: 2
+
+Designers: 1
+
+Alison: 3
+
+Overline: 1
+
+S14E7: 1
+
+Driver: 1
+
+PostgreSQL: 2
+
+Gateway: 1
+
+Controller: 1
+
+Contribution: 1
+
+Angela: 2
+
+Datagov: 1
+
+Airflow: 1
+
+Sport: 1
+
+Names: 3
+
+Peter: 2
+
+Specifications: 1
+
+Plantir: 1
+
+Introducing: 2
+
+SSL: 1
+
+MUD: 2
+
+Case: 1
+
+Dropbox: 2
+
+S17E4: 1
+
+Immel: 2
+
+Francis: 1
+
+Testcontainers: 1
+
+Bajo: 2
+
+S9E3: 1
+
+Doc: 1
+
+Nest: 1
+
+Lim: 1
+
+Draw: 1
+
+Oriented: 2
+
+PageSpeed: 1
+
+Carey: 2
+
+Express: 4
+
+Sarons: 2
+
+Zero: 1
+
+Micro: 1
+
+Childrens: 1
+
+Supabase: 1
+
+Mass: 1
+
+Tailwind: 1
+
+Lead: 5
+
+Kaplan-Moss: 2
+
+Titstare: 1
+
+Sourcerer: 1
+
+EEOC: 1
+
+Kims: 4
+
+Continuing: 1
+
+Slack: 5
+
+S20E4: 1
+
+Millennium: 1
+
+80: 1
+
+Glass: 2
+
+Alan: 1
+
+Leap: 3
+
+HP: 1
+
+Go: 14
+
+Conversations: 1
+
+Deskcom: 1
+
+Colombia: 3
+
+Gulf: 2
+
+Win: 2
+
+JSON: 6
+
+Oregon: 1
+
+Died: 1
+
+77: 1
+
+APC: 1
+
+HTTP: 2
+
+Racial: 2
+
+Taking: 1
+
+Month: 1
+
+Chad: 2
+
+Staff: 2
+
+Visualization: 1
+
+Preethis: 1
+
+Hassabis: 2
+
+Tribeca: 1
+
+Goulbourne: 1
+
+Create: 1
+
+Markup: 5
+
+Says: 3
+
+1973: 1
+
+PyLadiesATL: 1
+
+Figured: 1
+
+Line: 5
+
+Processingjs: 1
+
+Explains: 1
+
+S8E4: 1
+
+EP3: 1
+
+Depart: 1
+
+Pong: 2
+
+Shaws: 1
+
+Getting: 7
+
+II: 12
+
+Vaidehi: 3
+
+Office: 2
+
+Sams: 1
+
+Never: 2
+
+Kunche: 3
+
+95: 1
+
+Include: 1
+
+Yahoo: 4
+
+Carina: 2
+
+Liebeskind: 2
+
+Campbell: 1
+
+Readers: 1
+
+IBEAM: 1
+
+Peruvian: 1
+
+Million: 2
+
+Sydney: 1
+
+Egorov: 2
+
+Novell: 2
+
+Jing: 3
+
+Improve: 2
+
+Kahn: 2
+
+S4E8: 1
+
+Submission: 1
+
+Agile: 8
+
+11: 2
+
+S3: 3
+
+Coffee: 1
+
+Varun: 3
+
+Hypercard: 1
+
+Terri: 2
+
+Falsehoods: 1
+
+Shubheksha: 2
+
+Completeness: 1
+
+Costa: 3
+
+S23E1: 1
+
+Tavern: 1
+
+2006: 1
+
+Tunnel: 1
+
+Covenant: 2
+
+Reading: 2
+
+Monroe: 1
+
+S6E6: 1
+
+ElasticCourtney: 1
+
+26: 2
+
+S13E8: 1
+
+Crossover: 1
+
+Century: 1
+
+Presidential: 1
+
+Ticket: 1
+
+Tessel: 1
+
+Ira: 1
+
+2-in-1: 2
+
+Halpern: 6
+
+Best: 2
+
+Handlebars: 1
+
+Worried: 1
+
+Daniels: 4
+
+Free: 9
+
+Zuckerberg: 1
+
+Monkeys: 1
+
+CodeBookClub: 1
+
+OWL: 2
+
+Skoulikari: 2
+
+Designing: 4
+
+Jerod: 2
+
+On-premises: 1
+
+Hue: 1
+
+VoIP: 1
+
+Loop: 1
+
+Engineers: 3
+
+Virta: 1
+
+Sailor: 2
+
+Megan: 3
+
+BattleBots: 1
+
+RuboCop: 1
+
+McLarty: 2
+
+Deal: 2
+
+143: 1
+
+Without: 1
+
+Post: 3
+
+Juan: 4
+
+Science: 17
+
+$380K: 1
+
+QA: 1
+
+DevRel: 1
+
+PhoneGap: 1
+
+Personal: 3
+
+Nurturing: 1
+
+Architectures: 1
+
+Better: 2
+
+S5E7: 1
+
+Ventures: 1
+
+Indias: 1
+
+Landmark: 1
+
+Investigating: 1
+
+Sourcing: 2
+
+Targeted: 2
+
+Manifesto: 5
+
+Seek: 2
+
+#MentorMonday: 1
+
+Chriss: 1
+
+Femgineer: 2
+
+Jordan: 2
+
+Aspinwall: 2
+
+BuzzFeed: 2
+
+Fend: 1
+
+Doug: 1
+
+Rubberducking: 1
+
+Sponsors: 1
+
+Detection: 1
+
+Physicists: 1
+
+Maxi: 1
+
+Mexico: 1
+
+Heidi: 1
+
+Netcat: 1
+
+APIs: 6
+
+Workout: 1
+
+Tendinitis: 1
+
+PyCon: 1
+
+Jonathan: 4
+
+Logingov: 1
+
+Palantir: 1
+
+Thrift: 1
+
+Component: 1
+
+Newspaper: 1
+
+S23E2: 1
+
+Lenos: 1
+
+Malware: 1
+
+Whether: 1
+
+Ignores: 1
+
+Nakamotos: 1
+
+Newmark: 2
+
+Initially: 1
+
+Apprentice: 1
+
+Changing: 1
+
+Aim: 1
+
+Canvs: 1
+
+Strain: 1
+
+Catalog: 1
+
+Empowering: 2
+
+Promoting: 1
+
+2007: 1
+
+Bourlon: 1
+
+Programming: 21
+
+SAS: 1
+
+Highway: 1
+
+Nintendo: 1
+
+108: 1
+
+Creating: 7
+
+S5E8: 1
+
+Vancouver: 1
+
+2-4: 1
+
+Theater: 2
+
+Mincey: 1
+
+S20E5: 1
+
+Affect: 1
+
+Udacity: 6
+
+Calls: 1
+
+Tests: 1
+
+Wolter: 2
+
+S8E5: 1
+
+Retirees: 1
+
+Notion: 1
+
+Elecia: 3
+
+Netlify: 5
+
+Time: 4
+
+Julia: 10
+
+Anthony: 2
+
+InVision: 2
+
+Sun-Times: 4
+
+Tuesday: 1
+
+S16E6: 1
+
+Rails: 40
+
+Japanese: 1
+
+111: 1
+
+Automattic: 1
+
+Faker: 1
+
+Rob: 4
+
+Pirate: 1
+
+Stay: 1
+
+#21DayCkChallenge: 1
+
+Retrospective: 1
+
+Torvalds: 1
+
+S17E5: 1
+
+Collabora: 1
+
+Mata: 1
+
+Links: 366
+
+Airlines: 2
+
+Piston: 1
+
+Amir: 2
+
+Junior: 2
+
+Recall: 1
+
+CodeNow: 1
+
+Jeffery: 2
+
+Cultivated: 1
+
+Military: 2
+
+Colorado: 1
+
+NASA: 3
+
+Leadership: 1
+
+Alacrinet: 1
+
+Stella: 3
+
+Contribute: 1
+
+Andrew: 7
+
+Specialist: 1
+
+Feedback: 1
+
+S18E4: 1
+
+Cups: 1
+
+Mount: 1
+
+Nextdoor: 1
+
+Alchemy: 1
+
+Fees: 1
+
+30: 6
+
+Timer: 1
+
+Cody: 1
+
+Firefox: 2
+
+LA: 1
+
+Hintons: 1
+
+Valeries: 1
+
+Vacuum: 1
+
+Sprite: 1
+
+Studios: 1
+
+Glitch: 2
+
+South: 6
+
+Thoughtworks: 1
+
+OSCP: 1
+
+Vs: 1
+
+CS193P: 1
+
+Interface: 4
+
+Glimmer: 2
+
+Developing: 3
+
+Knight: 3
+
+Gorton: 2
+
+Study: 2
+
+Breast: 1
+
+RSpec: 4
+
+Coolest: 1
+
+Exhibit: 1
+
+Exits: 1
+
+Sharon: 2
+
+Reviewer: 1
+
+Hungry: 1
+
+S19E3: 1
+
+Politics: 1
+
+Printers: 1
+
+Square: 1
+
+Nabors: 9
+
+Grownups: 3
+
+Impossible: 1
+
+12: 2
+
+Ensues: 2
+
+Drydens: 1
+
+Mathpath: 1
+
+ConnectHome: 1
+
+Lovelace: 1
+
+Designs: 1
+
+Showing: 1
+
+Johnnys: 2
+
+Zed: 7
+
+Crimereports: 1
+
+Battery: 2
+
+WarGames: 1
+
+Ago: 1
+
+Spark: 3
+
+McGavren: 2
+
+Emilys: 1
+
+F#: 1
+
+96: 1
+
+Departments: 1
+
+Norman: 1
+
+Lin: 2
+
+Exploratorium: 1
+
+Hamden: 1
+
+VC: 1
+
+AR: 7
+
+Fernandez: 1
+
+Marc: 3
+
+Lot: 1
+
+Weekly: 1
+
+Webrat: 1
+
+Jennifer: 1
+
+Consciousness: 1
+
+Alicia: 5
+
+Pictures: 1
+
+Transformation: 2
+
+Acevedo: 3
+
+Unity: 11
+
+Milstein: 1
+
+Needs: 1
+
+Oglesby: 1
+
+Delight: 1
+
+Phoebe: 4
+
+Brittney: 4
+
+Devslopes: 1
+
+Zapier: 1
+
+Location: 2
+
+Public: 7
+
+White: 10
+
+Long-Term: 1
+
+Taliban: 1
+
+Good: 2
+
+Comedy: 7
+
+Fisher: 2
+
+Shorty: 1
+
+Wilburn: 2
+
+81: 1
+
+45: 1
+
+63: 1
+
+Nerd: 3
+
+PAWS: 1
+
+GSA: 1
+
+Show: 371
+
+Teaching: 1
+
+Megabill: 1
+
+Flatiron: 3
+
+CTOs: 1
+
+Applitools: 2
+
+Universitys: 1
+
+S15E7: 1
+
+UAE: 1
+
+Kode: 1
+
+Wes: 3
+
+S22E3: 1
+
+Storygraph: 2
+
+Pop: 1
+
+27: 2
+
+Rock: 2
+
+Waterloo: 3
+
+Euro: 1
+
+Kuo: 1
+
+Twine: 2
+
+Monsters: 1
+
+Inverted: 1
+
+Nitpicks: 1
+
+Imaginary: 1
+
+Intuit: 3
+
+Omegle: 1
+
+Center: 8
+
+Developers: 9
+
+Stripe: 4
+
+Diffusion: 1
+
+2C: 1
+
+Hedge: 1
+
+Buddhist: 1
+
+Award: 2
+
+Hypertext: 2
+
+Miller: 4
+
+Queens: 3
+
+Institute: 7
+
+Liz: 2
+
+Sinclair: 1
+
+Difference: 1
+
+Inline: 1
+
+Became: 1
+
+Harvards: 2
+
+Disrupt: 2
+
+Observability: 1
+
+Demonstrating: 1
+
+Power: 1
+
+Fedcap: 1
+
+Malan: 4
+
+Jekyll: 1
+
+Aidan: 5
+
+Lima: 1
+
+S14E8: 1
+
+Tutorials: 2
+
+Community: 7
+
+Oppressed: 1
+
+Solution: 1
+
+Phinney: 2
+
+Katherine: 5
+
+NVDA: 1
+
+Angry: 1
+
+Bottom-up: 1
+
+Lynn: 1
+
+"You: 1
+
+State: 3
+
+Florida: 1
+
+Algorithmic: 1
+
+Blogging: 1
+
+Programmers: 1
+
+Stops: 1
+
+Made: 3
+
+Oh: 1
+
+ITP: 3
+
+S24E1: 1
+
+Empower: 1
+
+Ann: 5
+
+Hursts: 1
+
+Emerson: 2
+
+Vagrant: 1
+
+Pregnant: 1
+
+TCP: 2
+
+Deployment: 1
+
+Directory: 2
+
+Burkett: 2
+
+Counseling: 1
+
+Firms: 1
+
+Today: 4
+
+S21E4: 1
+
+Complete: 3
+
+Anchor: 1
+
+Registration: 1
+
+Palana: 2
+
+NoSQL: 2
+
+GL: 1
+
+Hack: 16
+
+Supervising: 1
+
+Punish: 1
+
+Properly: 1
+
+Yitbarek: 3
+
+S6E7: 1
+
+Music: 2
+
+Dont: 8
+
+S9E4: 1
+
+Soldering: 1
+
+[VIDEO]: 2
+
+Dribbbilisation: 1
+
+Carter: 2
+
+JavaScript: 87
+
+Insightful: 1
+
+S7E6: 1
+
+JSCONF: 1
+
+Dunn: 1
+
+Viable: 1
+
+Billion: 1
+
+View: 5
+
+Questions: 1
+
+Store: 4
+
+Brought: 1
+
+Gwendolyn: 1
+
+Forough	: 1
+
+Orthogonality: 1
+
+Either: 1
+
+Minecraft: 3
+
+Abacus: 2
+
+78: 1
+
+Frazelle: 3
+
+Skates: 1
+
+Sandi: 5
+
+Hector: 2
+
+Yammer: 2
+
+Orenstein: 2
+
+Independents: 1
+
+144: 1
+
+Clarence: 2
+
+Blind: 1
+
+NET: 13
+
+Christian: 1
+
+126: 2
+
+Bias": 1
+
+Emacs: 2
+
+Tacit: 1
+
+Config: 1
+
+EDJE: 1
+
+Active: 2
+
+ZocDoc: 1
+
+7-Minute: 1
+
+Erica: 3
+
+UIKit: 1
+
+82: 2
+
+$13: 1
+
+Jump: 1
+
+Maeda: 2
+
+Surely: 1
+
+Tech: 50
+
+Yehuda: 4
+
+S7E7: 1
+
+46: 1
+
+S17E6: 1
+
+Odin: 4
+
+Licenses: 1
+
+Dunbar: 2
+
+Therapist: 1
+
+Mums: 1
+
+StarCraft: 1
+
+Neon: 1
+
+Whatever: 1
+
+Springer: 1
+
+28: 1
+
+Trial: 2
+
+Bluemix: 1
+
+Soft: 2
+
+Floating: 1
+
+Poindexter: 2
+
+S10E1: 1
+
+Article: 1
+
+13: 3
+
+Master: 3
+
+S23E3: 1
+
+Successful: 1
+
+Carmen: 5
+
+Veri: 1
+
+Officer: 4
+
+Maria: 4
+
+Postman: 2
+
+Elm: 1
+
+Telnet: 1
+
+Walker: 2
+
+Rescinding: 1
+
+Interactive: 3
+
+Poe: 1
+
+C2com: 1
+
+Roomba: 1
+
+Youre: 1
+
+Rocks: 1
+
+Morson: 1
+
+97: 1
+
+Skrollrjs: 1
+
+S15E8: 1
+
+112: 1
+
+S6E8: 1
+
+Vacations: 1
+
+Voice: 1
+
+Chen: 8
+
+Benchmarks: 1
+
+Embedded: 3
+
+Jamstack: 1
+
+31: 1
+
+S18E5: 1
+
+Codebase: 1
+
+Start: 3
+
+Woolard: 2
+
+Services: 13
+
+Specific: 1
+
+Jam: 2
+
+Moderation: 1
+
+Blog: 6
+
+Five: 3
+
+Times: 10
+
+Simmons: 7
+
+S8E6: 1
+
+Developer: 37
+
+Git: 20
+
+Kalbag: 2
+
+Wall: 1
+
+Facebook: 3
+
+Exercismio: 1
+
+Angie: 6
+
+Casimir: 2
+
+Colleen: 2
+
+S1E1: 1
+
+Object-oriented: 7
+
+Canada: 1
+
+Nyckel: 2
+
+Found: 2
+
+Pixel: 1
+
+Tapper: 1
+
+S20E6: 1
+
+AI-Generated: 2
+
+Budapest: 1
+
+S19E4: 1
+
+Monster: 3
+
+Build: 6
+
+130: 1
+
+Zeds: 1
+
+Delphi: 1
+
+IBM": 1
+
+Ale: 4
+
+Axel: 1
+
+Fong: 2
+
+"Standards": 1
+
+Jamshid: 2
+
+Department: 3
+
+Make: 9
+
+Angular: 15
+
+100K: 1
+
+Fiverr: 2
+
+Temping: 2
+
+Asana: 1
+
+Feynman: 1
+
+Hacker: 13
+
+Pimentel: 1
+
+Gravity: 1
+
+Derailed: 1
+
+Railsbridge: 1
+
+Join: 3
+
+Voong-Fadel: 2
+
+JUnit: 1
+
+SDK: 2
+
+DJ: 2
+
+Four: 2
+
+Lots: 2
+
+Jenkins: 2
+
+Avdi: 1
+
+ZX: 1
+
+Consumer: 1
+
+Reliability: 3
+
+S25E1: 1
+
+Bryan: 2
+
+Dominguez: 2
+
+Grimm: 1
+
+ORM: 1
+
+Kirkland: 1
+
+Gap: 1
+
+Codebar: 2
+
+Gokul: 2
+
+CodeWeekend: 2
+
+Organizational: 1
+
+Nickolas: 3
+
+Houston: 1
+
+World: 5
+
+Smashing: 4
+
+Graham: 2
+
+Atlassian: 2
+
+MOMA: 1
+
+RMI: 1
+
+S24E2: 1
+
+VP: 8
+
+Katherines: 3
+
+Taelurs: 1
+
+Medicine: 1
+
+Retaliatory: 1
+
+Trim: 1
+
+Maryland: 1
+
+Lifehacker: 6
+
+Failure: 3
+
+Cat: 1
+
+Exporting: 1
+
+Assembly: 10
+
+CI/CD: 6
+
+Accenture: 2
+
+Woman: 1
+
+Basecamp: 1
+
+Artificial: 5
+
+Jocko: 1
+
+Elecias: 1
+
+Sierra: 1
+
+S9E5: 1
+
+MXNet: 1
+
+Cardboard: 1
+
+Tom: 1
+
+Son: 1
+
+Law: 2
+
+Breakup: 2
+
+Grails: 1
+
+Hiroko: 3
+
+Disabilities: 2
+
+Saujanis: 1
+
+Newbie: 6
+
+Minimum: 1
+
+Goods: 2
+
+127: 1
+
+Polygon: 1
+
+Signaling: 1
+
+Jay: 8
+
+Nemeses: 1
+
+Unites: 1
+
+Froggy: 1
+
+Skeuomorphism: 1
+
+Overtone: 1
+
+Traversal: 1
+
+WebAssembly: 1
+
+Alpert: 2
+
+Celia: 3
+
+Repository: 1
+
+Pier: 1
+
+Berlin: 2
+
+Safety: 2
+
+Practitioner: 1
+
+Addresses: 1
+
+Blockly: 1
+
+America: 8
+
+S22E4: 1
+
+Fetch: 1
+
+Lung: 2
+
+TechHire: 5
+
+Shows: 1
+
+Lighthouse: 1
+
+Freedom: 1
+
+McKinseys: 1
+
+Speight: 2
+
+Matz: 1
+
+2D: 1
+
+AlexaSite: 1
+
+Studio: 8
+
+Vets: 3
+
+Visible: 1
+
+Toolkit: 1
+
+Fortunes: 1
+
+Act: 4
+
+Laurene: 2
+
+Crime: 1
+
+Memoization: 1
+
+Love: 3
+
+79: 1
+
+Leading: 1
+
+Coachme: 1
+
+$1K: 1
+
+Bogota: 1
+
+S14E9: 1
+
+Ninja: 1
+
+"Why: 1
+
+AppleTalk: 1
+
+Scala: 1
+
+Earl: 2
+
+Republicans: 4
+
+FreeCodeCamp: 2
+
+Moviegoing: 1
+
+List: 10
+
+Ins: 1
+
+OWASP: 2
+
+Accountant: 2
+
+IoT: 1
+
+Ministers: 1
+
+Instagram: 15
+
+Pocket: 3
+
+Quora: 1
+
+Taming: 1
+
+Ordinary: 2
+
+SFU: 2
+
+HarperDB: 2
+
+Fool: 1
+
+Stephanies: 4
+
+PWA: 2
+
+Monsegur: 2
+
+145: 1
+
+Googlers: 1
+
+Sporting: 2
+
+Briannas: 2
+
+Nader: 3
+
+Bos: 3
+
+NoJS: 1
+
+Computational: 1
+
+Scratch: 5
+
+Shonas: 2
+
+Engine: 4
+
+Cameras: 2
+
+Kubernetes: 7
+
+Transsexual: 1
+
+Rising: 1
+
+S21E5: 1
+
+Von-Neumann: 1
+
+Austin: 2
+
+Type: 1
+
+Underscore: 1
+
+Flannigan: 1
+
+Numbers: 1
+
+Bailey: 1
+
+Intel: 2
+
+Philip: 3
+
+WhatsApp: 1
+
+Cycle: 1
+
+Madisons: 1
+
+Storybook: 1
+
+Correlation: 1
+
+Vue: 7
+
+Advanced: 1
+
+Stanley: 1
+
+Spike: 1
+
+Co-founder: 1
+
+64: 4
+
+Motors: 1
+
+PayScale: 1
+
+Portugal: 1
+
+Tutorial: 2
+
+Evan: 4
+
+Skills: 4
+
+Correction: 1
+
+Governance: 1
+
+Fugate: 1
+
+Real: 2
+
+Barbarian: 1
+
+Detectives: 1
+
+Thursday: 1
+
+Occupational: 4
+
+Awards: 2
+
+AI-related: 1
+
+Bigtable: 1
+
+Microprocessor: 1
+
+Alex: 12
+
+JQuery: 1
+
+Welcome: 3
+
+Declaration: 1
+
+Corinne: 2
+
+S16E7: 1
+
+Valerie: 3
+
+Remote: 3
+
+Ish: 2
+
+YAGNI: 2
+
+Hyphen: 2
+
+GM: 1
+
+Knights: 1
+
+Brown: 6
+
+Behind: 1
+
+Brandon: 1
+
+Coach: 3
+
+HR: 2
+
+Ruby: 59
+
+PalmPilot: 1
+
+Robs: 1
+
+Treehouse: 7
+
+PodcastWe: 1
+
+POODR: 7
+
+Stanfords: 1
+
+Moogfest: 1
+
+Lapa: 1
+
+Ada: 6
+
+Chassis: 1
+
+Amsterdam: 1
+
+Rockbot: 1
+
+Heres: 3
+
+Age: 3
+
+S9E6: 1
+
+News: 5
+
+Supporting: 1
+
+S17E7: 1
+
+Bath: 1
+
+Greffly: 2
+
+Font: 2
+
+Take: 2
+
+ACM: 2
+
+Wearing: 1
+
+Indiegogo: 3
+
+QuickNode: 1
+
+IndexedDB: 1
+
+HAT: 1
+
+Vercel: 2
+
+CSS: 71
+
+DoSomething: 1
+
+Ls: 1
+
+Seen: 1
+
+Adam: 3
+
+Objective-C: 2
+
+Ministry: 2
+
+Edward: 1
+
+Karlsson: 2
+
+ProPublica: 1
+
+Attacks: 1
+
+Twitter: 29
+
+7th: 1
+
+Satoshi: 2
+
+Stylo: 1
+
+Github: 7
+
+Warehouse: 1
+
+128: 1
+
+Montage: 1
+
+Haught: 2
+
+Challenge: 4
+
+Fizz: 1
+
+S22E5: 1
+
+Breaking: 3
+
+Suzs: 1
+
+D3: 2
+
+Kate: 5
+
+Hinkle: 2
+
+98: 2
+
+Danilo: 3
+
+Intelligence: 2
+
+SoapUI: 1
+
+S11E1: 1
+
+Kyla: 2
+
+Copyright: 1
+
+Debt: 1
+
+Hackbright: 3
+
+S2E1: 1
+
+Repeat: 2
+
+Bruce: 1
+
+Bloomberg: 2
+
+CrowdStrike: 1
+
+Upcase: 2
+
+ISA: 1
+
+Devons: 1
+
+Tinkertoy: 1
+
+Atlanta: 2
+
+Educational: 1
+
+Super: 1
+
+Honey: 2
+
+Beasley: 2
+
+Maps: 2
+
+Liana: 2
+
+"Tales: 1
+
+Languages: 1
+
+Obie: 1
+
+[Jarviss: 1
+
+Sauced: 2
+
+Income-Share: 1
+
+Journeys: 1
+
+Sian: 1
+
+GreenSock: 3
+
+Wow: 1
+
+Windows: 1
+
+Solid-state: 1
+
+Virtual: 7
+
+NYPL: 1
+
+Awesome: 2
+
+TTS: 1
+
+Guidelines: 6
+
+Youll: 3
+
+Nell: 3
+
+Swyx: 1
+
+Format: 1
+
+Michael: 10
+
+Old: 2
+
+Derksen-Staats: 2
+
+Abdalla: 2
+
+Front-end: 1
+
+OSullivan: 1
+
+Overlines: 1
+
+Compiler: 2
+
+Facts: 1
+
+Lisbon: 1
+
+Alexa: 1
+
+Mozillas: 1
+
+S21E6: 1
+
+14-year: 1
+
+"Hacking: 1
+
+Hightower: 4
+
+Vaya: 2
+
+YouTube: 22
+
+Sloan: 1
+
+Uncle: 1
+
+Message: 1
+
+Marketplace: 1
+
+Rockets: 1
+
+Days: 3
+
+Preethi: 2
+
+Sennett: 2
+
+65: 1
+
+Functions: 2
+
+Opportunity: 2
+
+Victoria: 3
+
+Tariffs: 3
+
+March: 6
+
+Sensitivity: 1
+
+Delia: 2
+
+Workflow: 1
+
+Mefisto: 2
+
+Kinsey: 2
+
+Publicis: 2
+
+Eiffel: 1
+
+Secure: 2
+
+Video: 1
+
+Spawn: 1
+
+Preparation: 1
+
+Rebecca: 5
+
+S7E8: 1
+
+Excel: 3
+
+Camille: 6
+
+UX: 14
+
+Heads: 2
+
+Left: 1
+
+Jenn: 4
+
+NY: 2
+
+Fowler: 5
+
+113: 1
+
+Hit: 1
+
+Lyric: 1
+
+Hoover: 2
+
+$65: 1
+
+FreeCompute: 1
+
+Like: 2
+
+Codeorg: 1
+
+Room: 4
+
+"Changing: 1
+
+Dies: 1
+
+Gutenberg: 1
+
+Afghan: 1
+
+Nicklas: 1
+
+Hurt: 1
+
+Sync: 3
+
+Running: 3
+
+Ze: 4
+
+Insights: 1
+
+Development: 11
+
+29: 1
+
+DOJ: 1
+
+Sequential: 1
+
+Consensus: 1
+
+S1E2: 1
+
+Simulation: 1
+
+Jaime-Alexis: 2
+
+Launch: 3
+
+Place: 1
+
+"Code: 1
+
+Listeners: 1
+
+Injection: 1
+
+Lieberman: 1
+
+Finally: 4
+
+Farhana: 3
+
+Idea: 1
+
+Professional: 1
+
+Notability: 1
+
+Ehterium: 1
+
+S8E7: 1
+
+Partners: 1
+
+Literacy: 1
+
+Homeschooling: 1
+
+Integrated: 2
+
+Rohn: 1
+
+Nteract: 1
+
+Alphabet: 2
+
+Barth: 2
+
+Rabinowitz: 3
+
+Monopoly: 1
+
+Ford: 8
+
+Stable: 1
+
+Felt: 2
+
+Breakfast: 1
+
+Davis: 8
+
+Water: 4
+
+Floats: 1
+
+Magazines: 1
+
+Truck: 1
+
+Summer: 7
+
+Archiving: 1
+
+Feldman: 4
+
+Matts: 5
+
+Wiggly: 1
+
+Stealth: 1
+
+S16E8: 1
+
+Seeing: 1
+
+Gutierrez: 1
+
+Threejs: 1
+
+Meetupcom: 1
+
+Future: 1
+
+Structurelessness: 1
+
+Mazières: 2
+
+Saron: 44
+
+Sundance: 1
+
+Wordle: 2
+
+Madness: 1
+
+Wars: 1
+
+Firehose: 2
+
+Break: 2
+
+GSAP: 1
+
+Friendly: 1
+
+Matsumoto: 1
+
+Rachel: 20
+
+Vector: 2
+
+Wenderlich: 1
+
+32: 2
+
+Derail: 2
+
+Research: 8
+
+Windisch: 2
+
+Kanika: 2
+
+Clinical: 2
+
+Twitch: 5
+
+Statistical: 1
+
+Nemeth: 2
+
+S25E2: 1
+
+Mode: 3
+
+Belong: 2
+
+Website: 10
+
+Mina: 3
+
+Valley: 3
+
+Sensay: 1
+
+Mixed: 5
+
+Svelte: 4
+
+Aguilar: 2
+
+Steel: 2
+
+Fears: 1
+
+Illustrator: 2
+
+S20E7: 1
+
+Solo: 1
+
+Aisle50: 1
+
+Andrea: 3
+
+MBAs: 1
+
+Christopher: 1
+
+Civil: 1
+
+Lauren: 2
+
+SydJS: 1
+
+Cyberas: 1
+
+India: 3
+
+AGI: 1
+
+Brussels: 1
+
+Another: 1
+
+Eloquent: 2
+
+TED: 5
+
+Studies: 1
+
+Unreal: 2
+
+Nuxt: 1
+
+Meet: 11
+
+Definition: 1
+
+146: 1
+
+Fortnite: 2
+
+50: 3
+
+Union: 2
+
+West: 1
+
+BDD/TDD: 1
+
+Quake: 1
+
+Bell: 2
+
+Courtney: 2
+
+Feuer: 1
+
+S15E9: 1
+
+Datanauts: 1
+
+MakerBot: 1
+
+Trapani: 5
+
+Drasner: 1
+
+S19E5: 1
+
+Fraser: 1
+
+131: 1
+
+83: 1
+
+UCLA: 2
+
+Redis: 1
+
+Damage: 1
+
+Palmer: 2
+
+Returns: 1
+
+Taught: 1
+
+Sports: 1
+
+Wacom: 1
+
+Large: 1
+
+Jacob: 4
+
+Luca: 3
+
+S10E2: 1
+
+FEMA: 1
+
+Inquirer: 2
+
+S24E3: 1
+
+AngularJS: 1
+
+Sciences: 1
+
+Mustafa: 2
+
+S23E4: 1
+
+47: 1
+
+Schools: 1
+
+Growth: 3
+
+Jill: 1
+
+Selassie: 2
+
+Global: 3
+
+Early: 2
+
+Ukraine: 3
+
+Nick: 5
+
+Nikolas: 2
+
+Thorson: 2
+
+Frelow: 3
+
+Astro: 1
+
+Learned: 2
+
+CS50: 11
+
+Restrictions: 1
+
+Way: 9
+
+14: 1
+
+S26E1: 1
+
+737: 1
+
+Illinois: 1
+
+Richard: 3
+
+Glassroom: 1
+
+DRY: 5
+
+Graphics: 3
+
+Joshi: 2
+
+Hex: 1
+
+Thor: 1
+
+Bin: 1
+
+Chandler: 2
+
+Anopheles: 1
+
+PRIMA: 2
+
+Linode: 3
+
+Detroit: 5
+
+JSX: 2
+
+Real-World: 1
+
+Fellow: 1
+
+Native: 5
+
+McCarty: 1
+
+Sourour: 2
+
+Student: 1
+
+Yes: 1
+
+Challenger: 1
+
+Diversify: 3
+
+Jose: 2
+
+Quincy: 9
+
+Platform: 2
+
+Johnson: 1
+
+"The: 1
+
+Episode: 13
+
+Hard: 6
+
+S18E6: 1
+
+Problem: 2
+
+Scoring: 1
+
+Concerns: 1
+
+D&ampI: 1
+
+Become: 2
+
+Common: 1
+
+Emotion: 1
+
+Tumbler: 1
+
+Sound: 2
+
+Gem: 1
+
+OpenFace: 1
+
+Part: 15
+
+Opera: 1
+
+System: 4
+
+Klossy: 1
+
+Logo: 1
+
+Wenches: 1
+
+Flask: 3
+
